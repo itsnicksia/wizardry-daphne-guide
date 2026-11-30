@@ -78,7 +78,7 @@ Promotional codes can be entered via the [Official Wizardry Store](https://store
 | |  |  |
 
 
-### Old Codes
+### Old Codes (may no longer work)
 | Code       | Contents       | Source             |
 |------------|----------------|--------------------|
 | `834ZG0vew8` | 200 Gem of Org | Social Media Event |
