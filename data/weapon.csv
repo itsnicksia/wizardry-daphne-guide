@@ -190,7 +190,7 @@ StartingRow,StartLoc,Type,Compendium Number,Item Name,Rank,# of Attacks,Buy Pric
 86,1H_Axe!A86,1H_Axe,189,Silver One-Handed Axe,Silver,1,,,100,0,0,0,0,0,6,0,0,0,120,0,0,0,0,0,6,0,0,0,139,0,0,0,0,0,6,0,0,0,158,0,0,0,0,0,6,0,0,0,178,0,0,0,0,0,6,0,0,0,Defense Penetration
 92,1H_Axe!A92,1H_Axe,190,Earthrend One-Handed Axe,Silver,1,,,95,0,0,0,0,0,6,0,0,0,115,0,0,0,0,0,6,0,0,0,134,0,0,0,0,0,6,0,0,0,153,0,0,0,0,0,6,0,0,0,173,0,0,0,0,0,6,0,0,0,"Defense Penetration, Earth Type"
 98,1H_Axe!A98,1H_Axe,191,Seafoam One-Handed Axe,Silver,1,,,95,0,0,0,0,0,6,0,0,0,115,0,0,0,0,0,6,0,0,0,134,0,0,0,0,0,6,0,0,0,153,0,0,0,0,0,6,0,0,0,173,0,0,0,0,0,6,0,0,0,"Defense Penetration, Water Type"
-104,1H_Axe!A104,1H_Axe,Ex.,Sovereign Axe,Silver,1,,,120,0,0,0,0,0,6,0,0,0,144,0,0,0,0,0,6,0,0,0,164,0,0,0,0,0,6,0,0,0,176,0,0,0,0,0,6,0,0,0,,,,,,,,,,,"Defense Penetration, Vitality Barrier, Passive SP Up"
+104,1H_Axe!A104,1H_Axe,Ex.,Sovereign Axe,Silver,1,,,120,0,0,0,0,0,6,0,0,0,144,0,0,0,0,0,6,0,0,0,164,0,0,0,0,0,6,0,0,0,176,0,0,0,0,0,6,0,0,0,184,0,0,0,0,0,6,0,0,0,"Defense Penetration, Vitality Barrier, Passive SP Up"
 110,1H_Axe!A110,1H_Axe,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 116,1H_Axe!A116,1H_Axe,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 122,1H_Axe!A122,1H_Axe,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -231,7 +231,7 @@ StartingRow,StartLoc,Type,Compendium Number,Item Name,Rank,# of Attacks,Buy Pric
 116,2H_Axe!A116,2H_Axe,216,Earthrend Two-Handed Axe,Silver,1,,,132,0,0,0,0,-8,6,0,-6,0,165,0,0,0,0,-8,6,0,-6,0,191,0,0,0,0,-8,6,0,-6,0,214,0,0,0,0,-8,6,0,-6,0,231,0,0,0,0,-8,6,0,-6,0,"Defense Penetration, Strength-Based +, Earth Type"
 122,2H_Axe!A122,2H_Axe,217,Seafoam Two-Handed Axe,Silver,1,,,132,0,0,0,0,-8,6,0,-6,0,165,0,0,0,0,-8,6,0,-6,0,191,0,0,0,0,-8,6,0,-6,0,214,0,0,0,0,-8,6,0,-6,0,231,0,0,0,0,-8,6,0,-6,0,"Defense Penetration, Strength-Based +, Water Type"
 128,2H_Axe!A128,2H_Axe,Ex.,Greataxe of the Azure Moon,Silver,1,,,150,0,0,0,0,-8,-15,0,-12,0,189,0,0,0,0,-8,-15,0,-12,0,216,0,0,0,0,-8,-15,0,-12,0,229,0,0,0,0,-8,-15,0,-12,0,233,0,0,0,0,-8,-15,0,-12,0,"Defense Penetration, Strength-Based +, Clean Hit"
-134,2H_Axe!A134,2H_Axe,Ex.,Gredge Reaper,Silver,1,,,145,0,0,0,0,-8,-5,7,-6,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Defense Penetration, Strength-Based +, Dark Type, Price of Darkness"
+134,2H_Axe!A134,2H_Axe,Ex.,Grudge Reaper,Silver,1,,,145,0,0,0,0,-8,-5,7,-6,0,184,0,0,0,0,-8,-5,12,-6,0,211,0,0,0,0,-8,-5,16,-6,0,224,0,0,0,0,-8,-5,18,-6,0,,,,,,,,,,,"Defense Penetration, Strength-Based +, Dark Type, Price of Darkness"
 140,2H_Axe!A140,2H_Axe,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 146,2H_Axe!A146,2H_Axe,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 152,2H_Axe!A152,2H_Axe,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,

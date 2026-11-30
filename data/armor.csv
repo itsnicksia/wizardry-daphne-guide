@@ -250,7 +250,7 @@ StartingRow,StartLoc,Type,Compendium Number,Item Name,Rank,Armor Type,Buy Price,
 380,Feet!A380,Feet,3252,Silver Heavy Armor Boots,Silver,Heavy,,1290,0,0,0,21,0,0,0,0,-2,0,0,0,0,30,0,0,0,0,3,0,0,0,0,35,0,0,0,0,8,0,0,0,0,42,0,0,0,0,14,0,0,0,0,48,0,0,0,0,20,0,
 386,Feet!A386,Feet,3253,Hard Snow Heavy Armor Boots,Silver,Heavy,,1620,0,0,0,39,0,-10,0,0,-10,0,0,0,0,48,0,-10,0,0,-10,0,0,0,0,53,0,-10,0,0,-10,0,0,0,0,60,0,-10,0,0,-10,0,0,0,0,66,0,-10,0,0,-10,0,Ice-Break Damage Reduction
 392,Feet!A392,Feet,Ex.,Greaves of the Eclipse,Silver,Heavy,,,0,0,0,30,0,0,0,0,-4,0,0,0,0,41,0,0,0,0,2,0,0,0,0,46,0,0,0,0,8,0,0,0,0,51,0,0,0,0,12,0,0,0,0,53,0,0,0,0,15,0,"Master of Guardianship, Passive HP Up"
-398,Feet!A398,Feet,Ex.,Heavy Armor Boots of Embers,Silver,Heavy,,,0,0,0,25,0,0,0,4,-2,-5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Evasion Up When Wielding Two-Handed Weapon
+398,Feet!A398,Feet,Ex.,Heavy Armor Boots of Embers,Silver,Heavy,,,0,0,0,25,0,0,0,4,-2,-5,0,0,0,36,0,0,0,4,4,-5,0,0,0,41,0,0,0,4,10,-5,0,0,0,46,0,0,0,4,14,-5,,,,,,,,,,,Evasion Up When Wielding Two-Handed Weapon
 404,Feet!A404,Feet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 410,Feet!A410,Feet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 416,Feet!A416,Feet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -337,7 +337,7 @@ StartingRow,StartLoc,Type,Compendium Number,Item Name,Rank,Armor Type,Buy Price,
 422,Hands!A422,Hands,Ex.,Shinobi Gauntlets of Obscurement,Silver,Light,,5299,0,0,0,11,0,3,0,0,3,0,0,0,0,17,0,3,6,0,3,0,0,0,0,23,0,3,12,0,3,0,0,0,0,27,0,3,16,0,3,0,0,0,0,30,0,3,19,0,3,0,Master of Lying in Wait
 428,Hands!A428,Hands,Ex.,Amatsu Tekko,Silver,Light,,5299,0,0,0,15,5,0,0,0,0,3,0,0,0,21,5,0,6,0,0,3,0,0,0,27,5,0,12,0,0,3,0,0,0,31,5,0,16,0,0,3,0,0,0,34,5,0,19,0,0,3,Piety Obstruction
 434,Hands!A434,Hands,Ex.,Meteoric Iron Vambraces,Silver,Light,,,0,0,0,15,0,0,0,0,0,0,0,0,0,21,0,0,6,0,0,0,0,0,0,27,0,0,12,0,0,0,0,0,0,31,0,0,16,0,0,0,0,0,0,34,0,0,19,0,0,0,Bow Proficiency
-440,Hands!A440,Hands,Ex.,Gauntlets of Embers,Silver,Light,,,0,0,0,15,0,0,0,2,0,-3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Attack Power Up When Wielding Two-Handed Weapon
+440,Hands!A440,Hands,Ex.,Gauntlets of Embers,Silver,Light,,,0,0,0,15,0,0,0,2,0,-3,0,0,0,21,0,0,6,2,0,-3,0,0,0,27,0,0,12,2,0,-3,0,0,0,31,0,0,16,2,0,-3,,,,,,,,,,,Attack Power Up When Wielding Two-Handed Weapon
 446,Hands!A446,Hands,3245,Silver Heavy Gauntlets,Silver,Heavy,,1350,0,0,0,21,0,0,-2,0,0,0,0,0,0,30,0,0,3,0,0,0,0,0,0,35,0,0,8,0,0,0,0,0,0,42,0,0,14,0,0,0,0,0,0,48,0,0,20,0,0,0,
 452,Hands!A452,Hands,3246,Heavy Gauntlets of Composure,Silver,Heavy,,1690,0,0,0,40,-20,-5,0,0,-20,0,0,0,0,49,-20,-5,5,0,-20,0,0,0,0,54,-20,-5,10,0,-20,0,0,0,0,61,-20,-5,16,0,-20,0,0,0,0,67,-20,-5,22,0,-20,0,
 458,Hands!A458,Hands,Ex.,Onyx Gauntlets,Silver,Heavy,,,0,0,0,30,0,0,1,0,-5,0,0,0,0,41,0,0,7,0,-5,0,0,0,0,46,0,0,13,0,-5,0,0,0,0,51,0,0,17,0,-5,0,0,0,0,53,0,0,20,0,-5,0,Defensive Obstruction
