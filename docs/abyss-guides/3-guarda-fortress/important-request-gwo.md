@@ -244,14 +244,16 @@ Saved the Duke and apprehended the mastermind.
     - When passing Zone 9, do not enter the blackmail evidence room, as it will trigger a Corrosion Sentry, potentially ruining a no Corrosion run.
 
 1. Progress (or warp if you can) to Zone 4 Tunnels and talk to the amnesiac skeleton Duke Elequon, he will give you a secret password (you don't need to remember it).
-2. Progress (or warp if you can) to Zone 6 and speak with an NPC sand ghost. Give it the password to gain access to a hidden room.
+2. Progress (or warp if you can) to Zone 6 and speak with an NPC sand ghost. Note the map tile with the sand ghost is variable and csn move with abyss map resets.  Give it the password to gain access to a hidden room.
 3. Enter room and interact with all the items in the room. Make sure to pick up the Master Key. (It is not necessary to enter Elequon's room)
-4. Head to Zone 10 and enter the previously locked room (the room opposite of the room containing the Teleporter that takes you back to Zone 9's Harken) and interact with all the items inside. You can get an achievement for disregarding Lulunarde's warnings.
-5. After interacting with all the shinies in the mastermind's room, take the teleporter in the mastermind's room, then take the teleporter in the room it takes you to. Take the Harken back to town (if you haven't saved Liam this is a good time to) then travel to Royal Capital Luknalia and gamble with the swindlers. They will con you with a different game this time. If you lose the gamble you can choose to attack them and if you win, you gain the mastermind's items. If you cannot win, you can die and then tell Lulu that they are blowing on the dice. You want to make them bet first. Tell them you know Lady Luck afterwards, and you can avoid the fight.
-6. Head back to the masterminds's room to get a clue on how to solve the puzzle ahead. You receive the clue by stepping on the rubble in the corner of the mastermind's room, which will give you a random hint for the Statue Puzzle (take note of this or put effort into remembering it). Proceed towards the Duke's party. As you make your away around the patrolling enemies you will find half of the statues in one room and the other half in the next room as you follow their patrol path. Note the direction the busts are facing. This is similar to the statue puzzle in Abyss 1. 
-7. Once solved, head to the Duke's party and give the evidence to Clemente. 
-8. Notify Liam's parents of their child's whereabouts. 
-9. Defeat the Greater Warped One.
+4. Head to Zone 10 and enter the previously locked room (the room opposite of the room containing the Teleporter that takes you back to Zone 9's Harken) and interact with all the items inside. 
+5. After interacting with all the shinies in the mastermind's room, take the teleporter in the mastermind's room. It will take you to the room across the hall with the escape teleporter, Nd Lulunarde will suggest therr may be a way to change the destination. Take the escape teleporter to the Harken and head back to town (if you haven't saved Liam, or set the Saved  Missing Child flag in three cursed wheel, this is a good time to do so), then travel to Royal Capital Luknalia and gamble with the swindlers. They will con you with a different game this time. If you lose the gamble you can choose to attack them and if you win, you gain the mastermind's items. If you cannot win, you can die and then tell Lulu that they are blowing on the dice. You want to make them bet first. Tell them you know Lady Luck afterwards, and you can avoid the fight.
+6. Head back to the masterminds's room to get a clue on how to solve the puzzle ahead. You receive the clue by stepping on the rubble in the corner of the mastermind's room, which will give you a randomized hint for the Statue Puzzle (take note of this or put effort into remembering it).
+7. Proceed towards the Duke's party. As you make your away around the patrolling enemies you will find half of the statues in one room and the other half in the next room as you follow their patrol path. Note the direction the busts are facing. This is similar to the statue puzzle in Abyss 1. You must leave the heads on the statues that match the clue and your party configuration.
+8. Head back to the mastermind's room and take the teleporter. You'll know the puzzle was solved if you go to a different location than  before.  Note you'll get an achievement if you ignore Lulunarde's warnings about curses.
+10. Once solved, head to the Duke's party and give the evidence to Clemente. 
+11. Dont forget to notify Liam's parents of their child's whereabouts. 
+12. Defeat the Greater Warped One.
 
 #### Rewards
 
