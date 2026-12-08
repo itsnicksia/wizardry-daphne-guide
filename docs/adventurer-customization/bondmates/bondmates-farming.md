@@ -70,4 +70,10 @@ Work in progress.  [Contributions welcome](../../index.md#contributing).
 Work in progress.  [Contributions welcome](../../index.md#contributing).
 
 ## Deepsnow Hinterlands Bondmates
+Two of the faction 2 request bondmates are farmable without any boss battles or tablet searches, all you need to register is having the first body resurrected successfully. 
+ - Wheel to desired faction to obtain the request (Short Rest in the Cabin)
+ - Return and wheel to pontiff same node
+ - Complete the request by going to bigfoot cave and type "noah" when reversing the stonefolk
+ - This completes the requirement for any active faction 2 request 
+ Note: As this may be a bug
 Work in progress.  [Contributions welcome](../../index.md#contributing).
