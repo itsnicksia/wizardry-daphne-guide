@@ -85,7 +85,7 @@ The following table gives you details about the Lamps that unlock more of the We
 
 
 
-<sup>†</sup> <small>You start with 4 Mind Pearls. Obtaining all currently available Lamps will give you a total of 50 Mind Pearls. (updated 4 Apr 2026)</small>  
+<sup>†</sup> <small>You start with 4 Mind Pearls. Obtaining all currently available Lamps will give you a total of 53 Mind Pearls. (updated 4 Apr 2026)</small>  
 
 ??? warning "Help, I'm Missing Guiding Lights!"
     If you met the requirements to obtain a guiding light but don't have it actually available in the Well for use, try exiting and restarting the game. Some of them seem to need a reboot to show up properly.  
