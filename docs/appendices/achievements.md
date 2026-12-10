@@ -1,8 +1,3 @@
----
-search:
-  boost: 0.2
----
-
 # Achievements  
 
 === "Abyss"
@@ -198,7 +193,6 @@ search:
     | 20 | Painting Collector IV | Acquire 20 paintings. | 
     | 20 | Painting Collector V | Acquire 40 paintings. | 
 
-
 === "Equipment"
 
     | Gems  | Name  | Description  | 
@@ -304,6 +298,10 @@ search:
     | 20 | Master of the Binding Rope I | Capture 1 bounty target alive. | 
     | 20 | Master of the Binding Rope II | Capture 5 bounty targets alive. | 
     | 20 | Master of the Binding Rope III | Capture 10 bounty targets alive. | 
+    | 20 | Novice Trapper | Catch an enemy with a Bear Trap. | 
+    | 20 | Advanced Trapper | Catch an enemy with a Deadfall Log. | 
+    | 20 | Intermediate Trapper | Win a battle against an enemy caught in a trap. | 
+    | 20 | Veteran Trapper | Catch an enemy in another trap immediately after catching it with a Deadfall Log. | 
 
 === "Explore"
 
