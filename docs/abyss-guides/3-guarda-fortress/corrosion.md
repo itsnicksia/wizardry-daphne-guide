@@ -1073,8 +1073,8 @@
 
             Directions 
             
-            - Do not enter this room as move down the Zone 9 hallway to the Zone 8 drop-down point
-            - To register you must head to the Zone 10 Fountain (do NOT exit) and then fight GWO 6 (Mastermind ending) or GWO 8 (Blackmail ending) as the registration node is Triumphant Return  
+            - Do not enter this room, just move down the Zone 9 hallway to the Zone 8 drop-down point
+            - To register you must head to the Zone 10 Fountain (do NOT exit) and continue to the GWO 6 (Mastermind ending) or GWO 8 (Blackmail ending) fight as the registration node is Triumphant Return  
 
             Notes
 
