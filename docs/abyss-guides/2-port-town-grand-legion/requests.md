@@ -565,8 +565,8 @@ Goetia -> Admiral Route
 - Wheel back and complete [Pickerel's Report](requests.md#pickerels-report) again
 - Once you report back to Pickerel, you will have a new dialog option to trick Vernant and lock him away
 - (Optional) Find the first merchant in the 2nd District (room immediately north of the mermaid statue you see when you enter). ~~You will have to disable the current to get there.~~
-- Find the second merchant at the Pier
-- Find the pale elf at the Pier
+- Find the second merchant at the Pier (x:11,y:12)  
+- Find the pale elf at the Pier (x:14,y:20)  
 - Pay him for the Ipiamarum or kill him for it. It makes no difference
 - Take the Ipiamarum back to Pickerel
 - Go to the mysterious door that seemed to have absolutely no purpose prior to now
