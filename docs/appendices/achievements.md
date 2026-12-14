@@ -192,7 +192,7 @@
     | 20 | Painting Collector III | Acquire 10 paintings. | 
     | 20 | Painting Collector IV | Acquire 20 paintings. | 
     | 20 | Painting Collector V | Acquire 40 paintings. | 
-
+	
 === "Equipment"
 
     | Gems  | Name  | Description  | 
@@ -342,6 +342,7 @@
     | 50 | 100th Login | Log in for a total of 100 days. | 
     | 50 | 300th Login | Log in for a total of 300 days. | 
     | 50 | 500th Login | Log in for a total of 500 days. | 
+    | 50 | 1,000th Login | Log in for a total of 1,000 days. | 
     | 20 | Character Aficionado | Record 10 characters in the Characters category of the Compendium. | 
     | 20 | Character Aficionado II | Record 30 characters in the Characters category of the Compendium. | 
     | 20 | Character Aficionado III | Record 50 characters in the Characters category of the Compendium. | 
