@@ -100,6 +100,16 @@
         | convert_to_md_table 
         | add_indentation(spaces=8) }}
 
+    === "Monk"
+        {{ populate_quicklist(filter_values=['Monk'], 
+        file='skills.csv',
+        return_columns=['Level','Name','Type','Restriction'],
+        filter_column='Class')
+        | linkify_quicklist_skillnames(page.file.src_uri)
+        | sort_mixed_values(sortcol="Level")
+        | convert_to_md_table 
+        | add_indentation(spaces=8) }}
+
     === "Wanderer"
         {{ populate_quicklist(filter_values=['Wanderer'], 
         file='unique-class-skills.csv',
