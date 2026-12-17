@@ -51,7 +51,7 @@ The base trait points an adventurer starts with considers multiple factors, incl
 |        |        Samurai        |    +2    |  +1 |       |    +1    |     +1    |       |      |
 |        |         Ranger        |    +1    |     |       |          |     +2    |   +1  |  +1  |
 |        |         Healer        |          |  +2 |   +2  |          |           |   +1  |      |
-|        |         Monk          |          |     |       |          |           |       |      |
+|        |         Monk          |    +2    |     |       |    +1    |     +1    |   +1  |      |
 |        |       Tall Mage       |    +1    |  +1 |       |          |     +1    |       |      |
 |        |   Silver-Haired Nun   |    +1    |  +1 |   +2  |    +2    |     +1    |       |  +1  |
 
