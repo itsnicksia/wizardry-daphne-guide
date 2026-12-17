@@ -83,7 +83,7 @@ The base trait points an adventurer starts with considers multiple factors, incl
     | Tall Mage         | 1            | 1           | 0.8          | 1.1      | 0.2    |
     | Silver-Haired Nun | 1            | 0.75        | 1.1          | 1        | 0.2    |
     | Dark Knight | 1.35            | 0.9        | 0.3          | 1        | 0.2    |
-    | FFXI Priestess | 1            | 0.5        | 1          | 1.1        | 0.2    |
+    | Priestess of the Far East | 1            | 0.5        | 1          | 1.1        | 0.2    |
     | Abhorrent One | 1.1            | 0.5        | 0.8          | 1.15        | 0.2    |
 
 === "Defensive Stats"
@@ -106,7 +106,7 @@ The base trait points an adventurer starts with considers multiple factors, incl
     | Tall Mage         | 1       | 0.85          | 0.7     | 0.95       |
     | Silver-Haired Nun | 1.15    | 1.15          | 0.7     | 1.1          |
     | Dark Knight       | 0.95       | 1.3        | 0.7          | 0.8       | 
-    | FFXI Priestess | 0.95            | 0.95        | 0.9          | 0.8        | 
+    | Priestess of the Far East | 0.95            | 0.95        | 0.9          | 0.8        | 
     | Abhorrent One | 1            | 0.95        | 1          | 0.8        | 
     
 === "Utility Stats"
@@ -129,7 +129,7 @@ The base trait points an adventurer starts with considers multiple factors, incl
     | Tall Mage         | 0.8    | 0.85        | 0.8        | 0.85         |
     | Silver-Haired Nun | 0.9    | 0.9         | 0.9        | 0.8          |
     | Dark Knight       | 0.6       | 0.6        | 0.8          | 0.75       | 
-    | FFXI Priestess | 0.6            | 0.6        | 0.6          | 0.9        | 
+    | Priestess of the Far East | 0.6            | 0.6        | 0.6          | 0.9        | 
     | Abhorrent One | 0.9           | 0.6        | 0.6          | 0.95        | 
 
 #### Formulae
