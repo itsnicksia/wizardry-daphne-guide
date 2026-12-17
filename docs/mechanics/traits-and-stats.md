@@ -51,6 +51,7 @@ The base trait points an adventurer starts with considers multiple factors, incl
 |        |        Samurai        |    +2    |  +1 |       |    +1    |     +1    |       |      |
 |        |         Ranger        |    +1    |     |       |          |     +2    |   +1  |  +1  |
 |        |         Healer        |          |  +2 |   +2  |          |           |   +1  |      |
+|        |         Monk          |          |     |       |          |           |       |      |
 |        |       Tall Mage       |    +1    |  +1 |       |          |     +1    |       |      |
 |        |   Silver-Haired Nun   |    +1    |  +1 |   +2  |    +2    |     +1    |       |  +1  |
 
@@ -76,6 +77,7 @@ The base trait points an adventurer starts with considers multiple factors, incl
     | Priest            | 0.9          | 0.9         | 1.2          | 0.9      | 0.2    |
     | Mage              | 0.5          | 1.2         | 1            | 0.7      | 0.2    |
     | Healer            | 0.4          | 1.1         | 1.1          | 0.6      | 0.2    |
+    | Monk              | 1            | 0.6         | 0.9          | 1.2      | 0.2    |    
     | Mage of the Black Rod         | 1.05         | 1           | 0.6          | 1        | 0.2    |
     | Samurai of the Black Rod         | 1.1         | 0.95           | 0.6          | 1        | 0.2    |
     | Tall Mage         | 1            | 1           | 0.8          | 1.1      | 0.2    |
@@ -98,6 +100,7 @@ The base trait points an adventurer starts with considers multiple factors, incl
     | Priest            | 1       | 1.1           | 0.8     | 1          |
     | Mage              | 0.9     | 1.1           | 0.7     | 0.9        |
     | Healer            | 0.95    | 1.1           | 1       | 1.35       |    
+    | Monk              | 0.95    | 0.95          | 1.1     | 1          |        
     | Mage of the Black Rod         | 0.98       | 0.9           | 0.85    | 1       |
     | Samurai of the Black Rod         | 0.96       | 0.9           | 0.85    | 0.8       |
     | Tall Mage         | 1       | 0.85          | 0.7     | 0.95       |
@@ -120,6 +123,7 @@ The base trait points an adventurer starts with considers multiple factors, incl
     | Priest            | 1      | 0.9         | 0.9        | 0.9          |
     | Mage              | 1.15   | 0.85        | 0.85       | 0.85         |
     | Healer            | 0.5    | 0.5         | 0.5        | 0.95         |
+    | Monk              | 0.6    | 0.6         | 0.6        | 0.95         |
     | Mage of the Black Rod         | 0.9    | 0.9         | 0.9        | 0.85         |
     | Samurai of the Black Rod         | 0.9    | 0.9         | 0.9        | 0.85         |
     | Tall Mage         | 0.8    | 0.85        | 0.8        | 0.85         |
