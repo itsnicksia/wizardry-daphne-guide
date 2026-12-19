@@ -1,6 +1,8 @@
 nav:
 
-  - Special Requests: 
+  - Special Requests:  
+    - Search for Paul a Man of No Means: './search-for-paul-a-man-of-no-means/search-for-paul-a-man-of-no-means.md'
+    - Ranger Work: './ranger-work/ranger-work.md'
     - FFXI Fantasy Castle of Deepest Dark: './ffxi-fantasy-castle-of-deepest-dark/ffxi-fantasy-castle-of-deepest-dark-guide.md'
     - Alabaster Hunting: './alabaster-hunting/alabaster-hunting.md'
     - Forbidden Area Exploration: './forbidden-area-exploration/forbidden-area-exploration.md'
@@ -11,8 +13,6 @@ nav:
     - Pixie and the Secret Garden: './pixie-and-the-secret-garden/pixie-and-the-secret-garden-guide.md'
     - Labyrinth of Fordraig: './labyrinth-of-fordraig/labyrinth-of-fordraig-guide.md'
     - Lamp of Malice: './lamp-of-malice/lamp-of-malice-text-guide.md'
-    - Ranger Work: './ranger-work/ranger-work.md'
-    - Search for Paul a Man of No Means: './search-for-paul-a-man-of-no-means/search-for-paul-a-man-of-no-means.md'
   - Battlefront of Heroes: 
     - Season 1: './battlefront/season-1/battlefront-season-1.md'
     - Season 2: './battlefront/season-2/battlefront-season-2.md' 
