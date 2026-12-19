@@ -20,7 +20,8 @@
             - There is no bad ending, and redoing the request "correctly" does not seem to produce any difference in ending.
         - Healers
             - Units
-                - [Anemone](../../adventurers/legendary-adventurers/details/Anemone.md) - Limited Legendary 
+                - [Anemone](../../adventurers/legendary-adventurers/details/Anemone.md) - Limited Legendary
+                - [Phyllisia](../../adventurers/legendary-adventurers/details/Phyllisia.md) - Limited Legendary
                 - [Camille](../../adventurers/general-adventurers/details/Camille.md) - General Adventurer 
             - You can choose to do a 1st run with or without a healer. It makes no difference.
             - You will receive a Camille for free after completing the 1st run.
