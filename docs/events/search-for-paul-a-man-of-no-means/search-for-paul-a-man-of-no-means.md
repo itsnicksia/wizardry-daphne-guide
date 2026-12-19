@@ -47,7 +47,7 @@
     - Can generate up to 4* Purple.
     - Has some innate Evasion. The first line will always be flat ASPD.
 
-## Forgotten Craft of the Medicinal Arts
+## Search for Paul, a Man of no Means
 
 ??? map "B1F"
     ![](./img/red-rock-temple-of-no-return-b1f.jpg)
