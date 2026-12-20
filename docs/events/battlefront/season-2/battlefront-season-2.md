@@ -1,6 +1,6 @@
 # Battlefront of Heroes - Season 2 
 
-!!! danger "This page is under construction"
+!!! danger "As most details are the same, most of this page has mainly been duplicated from [Season 1](../season-1/battlefront-season-1.md). Please report missed changes at the Discord below."
 
 !!! warning "For more detailed information and discussion"  
 
@@ -10,7 +10,7 @@
 
 !!! danger "Before You Begin - Read Me"  
     - Major Constraints  
-        - Rewards from each League are only obtained on the first clear. Unlike Season 1 you can re-enter earlier leagues and refight those battles.  
+        - Rewards from each League are only obtained on the first clear. Unlike Season 1 you can re-enter earlier leagues and refight those battles.  This makes it much easier to complete missions and earn all rewards not tied to league progress.
         - The Hero League is a massive difficulty spike. It may not be possible for a normal player to survive the first round. Only a handful of players globally have cleared it to-date.  
         - These two constraints have serious implications on the event's other mechanics.  
     - [Hero's Sigil: Fire](#heros-sigil-fire)   
@@ -28,7 +28,7 @@
 - Battlefront of Heroes is a standard, arena-style challenge with 4 Leagues. The difficulty level, number of matches, and roster size increases as you progress.  
 - Each season spotlights a subset of units that are granted a special set of buffs based on certain attributes. For Season 2 it is Fire, Elf/Elvaan, 1H Rods and Odachis. Class or alignment may be added in future seasons.  
 - Clearing a League rewards a medal that gives a permanent passive, which can be leveled up. See [Hero's Sigil: Fire](#heros-sigil-fire) for details.  
-- The Hero's Reward Missions offer up to 4 Doppel Quicksilver, a new item, which gives 25 Mastery (Discipline) experience to any unit. The other unique rewards are the Warstaff of Honor, a 1H Rod, and War Tachi of Honor, an Odachi.  
+- The Hero's Reward Missions offer up to 4 Doppel Quicksilver, which gives 25 Mastery (Discipline) experience to any unit. (One character used for Discipline is equivalent to 100 Mastery or 4 Doppel Quicksilvers.) The other unique rewards are the Warstaff of Honor, a 1H Rod, and War Tachi of Honor, an Odachi.  
 
 ## Requirements
 
@@ -42,6 +42,8 @@
     - Speak with the noble. Your choice does not matter. 
     - Speak to the receptionist, Beth, to learn more about the arena's rules and mechanics. 
     - Select "Participate", choose up to 8 members for your roster, and head to the right-hand room to begin your first match. 
+
+    Note that if you have participated in a previous season, you can just go directly to the Arena.
 
 ## Mechanics
 
@@ -113,18 +115,18 @@
 
 === "How to Exit the Arena"
 
-    - Ignore the warnings that you are permanently barred from competing if you leave the arena. 
+    - *Ignore the warnings that you are permanently barred from competing if you leave the arena.* 
     - To exit you must speak with Beth, the receptionist, and confirm that you want to leave. You will be Cursed Wheel back to the registration desk. You can exit freely at that point or re-register for your current League. 
     - League progress is not saved so you will start over at the first round. 
 
 === "Cursed Wheel"
 
-    - If you need to Cursed Wheel outside your current Abyss, then the Battlefront of Heroes will disappear from the world map.
+    - If you need to Cursed Wheel outside your current Abyss, then the Battlefront of Heroes may disappear from the world map.
     - If your Cursed Wheel node:
         - Puts you in the Royal Capital, then the invitation cutscene will automatically trigger. 
         - In a different city, the enter the Royal Capital from the world map. 
     - If it fails to trigger, then enter a different town or dungeon and re-enter the Royal Capital. 
-    - Unfortunately, you will have to go to the Beginning Abyss - BF2 and rewatch the scenes again with the noble. 
+    - Unfortunately, you may have to go to the Beginning Abyss - BF2 and rewatch the scenes again with the noble. 
 
 ### Battlefront Rules 
 
@@ -155,7 +157,7 @@
     === "Battle Character Screen" 
 
         <div align="center">
-        ![](./img/battlefront-rules.png)
+        ![](./img/battlefront-rules-season2.jpg)
         </div>
 
         - If you click on a character during battle you can see what buffs and debuffs are currently active.
@@ -163,10 +165,10 @@
     === "Battle Indicator"
     
         <div align="center">
-        ![](./img/battlefront-rules-flames.png)
+        ![](../season-1/img/battlefront-rules-flames.png)
         </div>
 
-        - The red diamonds represent the number of active special buffs. 
+        - The red diamonds represent the number of active special buffs on that character. 
 
 === "Restrictions" 
 
@@ -196,7 +198,7 @@
     === "List"
 
         <div align="center">
-        ![](./img/lurking-crow-battlefront-rules.png)
+        ![](./img/lurking-crow-battlefront-rules-season2.jpg)
         </div>
 
     === "Mechanics" 
@@ -204,13 +206,13 @@
         - Goes into effect once the battle starts. 
         - It can be repeated for each round, but you must flee and repeat the process.  
         - Once applied, it will continue to be applied to this battle round even if you again flee and re-enter the battle.  
-        - There does not appear to be any negative consequences or limit to the number of times it can be used. (Under Investigation).  
-        - Appears to stack with the standard Battlefront Rules. (Under Investigation). 
+        - There does not appear to be any negative consequences or limit to the number of times it can be used.  
+        - Appears to stack with the standard Battlefront Rules. 
 
     === "Crow Compendium"
 
         <div align="center">
-        ![](./img/lurking-crow-compendium.png)
+        ![](../season-1/img/lurking-crow-compendium.png)
         </div>
 
 === "Under Investigation"
@@ -501,12 +503,12 @@
 
     === "Description" 
 
-        ![](./img/doppel-quicksilver-description.png){ width="500" }
+        ![](../season-1/img/doppel-quicksilver-description.png){ width="500" }
 
 
     === "Discipline Menu" 
 
-        ![](./img/doppel-quicksilver-training-room.png){ width="500" }
+        ![](../season-1/img/doppel-quicksilver-training-room.png){ width="500" }
 
         - When you go to the Training Room - Discipline with a unit you will now see the Doppel Quicksilver as an available option. 
 
@@ -541,7 +543,7 @@
 
 === "Mission Pass Additional Rewards"    
 
-    ![](./img/mission-pass.png)  
+    ![](./img/mission-pass-season2.jpg){width=400}  
 
 
 === "F2P Reward Milestones"  
