@@ -50,7 +50,7 @@ def define_env(env):
         results = pd_read_csv(f'./data/{file}', keep_default_na = False)
         if filter_column != None and filter_values:
             results = results.query(f'`{filter_column}` in {filter_values}')
-#        results = results.infer_objects().fillna('')  # removed for fillna to str deprecation 
+            results = results.mask(results.isna(), '')
 
         # Only linkify names if file is adventurers.csv and required fields exist
         if file == 'adventurers.csv' and 'Name' in return_columns and 'Rarity' in results.columns:
@@ -123,11 +123,11 @@ def define_env(env):
   
         attribnames = ['TEMP'] + attribnames
         
-        eqdata.reset_index(inplace=True)
+        eqdata = eqdata.reset_index()
         eqdata = pd.wide_to_long(eqdata, attribnames, i='itemnumber', j='Enhance Level', suffix=r'\d+')
         itemrows = eqdata.index.get_level_values(1).nunique()
         eqdata = eqdata.sort_index(level ='itemnumber', sort_remaining = True)
-        eqdata.reset_index(inplace=True)
+        eqdata = eqdata.reset_index()
         eqdata = eqdata[unstackedcols[:2] + attribnames[:1]+['Enhance Level'] + attribnames[1:] + unstackedcols[2:]]
 
         # blank the duplicate title and effects cells in unstackedcols
