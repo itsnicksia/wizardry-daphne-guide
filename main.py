@@ -65,7 +65,7 @@ def define_env(env):
         
     @env.macro
     def get_equip_table_quicklist(armor_or_weapon, itemtype):
-        equipcols = range(2,80)
+        equipcols = range(2,60)
         eqdata = pd_read_csv(f'./data/{armor_or_weapon}.csv',
                               usecols=equipcols, 
                               dtype='str',
