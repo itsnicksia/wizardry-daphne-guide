@@ -114,8 +114,8 @@
     </div>
 
     - Only procs on basic attacks. Adds one extra hit to that attack.
-    - +6% proc chance when a two-handed weapon is equipped.
-    - Table values are the base proc chance and do not include the Luck or two-handed bonus.
+    - +6% proc chance when a 2H weapon is equipped.
+    - Table values are the base proc chance and do not include the Luck or 2H bonus.
     - Formula: Proc Chance % = `Base + (Luck x 0.08) + 6 (two-handed only)`
     - Example: Lv1 with 50 Luck and a two-handed weapon = 5 + 4 + 6 = 15%.
 
@@ -178,8 +178,8 @@
 
     === "Components" 
     
-        - Actual % = [Base %] + [Scaling %]
-        - Scaling % = ([Unit's Luck] x [Scaling Factor]) / 100
+        - Actual % = Base % + Scaling %
+        - Scaling % = (Unit's Luck x Scaling Factor) / 100
         - Use the Scaling Factor as a plain number in the formula (40% → 40).
         - The roll succeeds when Actual % is higher than a random number from 0 to 99.
         - Unyielding Will to Fight rounds the Scaling % down to a whole number. The others keep the decimal.
@@ -191,8 +191,8 @@
             - Skill Level 4 
         - Calculation
             - Base % at Lv 4 = 26%
-            - Scaling % at Lv 4 = ([50] x [40]) / 100 = 20%
-            - Actual % = [Base %] + [Scaling %] = 26% + 20% = 46%
+            - Scaling % at Lv 4 = (50 x 40) / 100 = 20%
+            - Actual % = Base % + Scaling % = 26% + 20% = 46%
 
 === "Assault Guard" 
 
@@ -221,8 +221,8 @@
 
     </div>
 
-    - As noted in the description the proc chance is not based off a Trait like Luck, it is static. 
-    - Defense is not added until Level 3, which is not how it is described in the passive description. You gain an additional 10 DEF at Level 5 and Level 7.  
+    - As noted in the description, the proc chance is static. 
+    - Defense is not added until Level 3. You gain an additional +10 DEF at Level 5 and Level 7.  
     - If building a long-term Knight, the main thresholds are at Level 3 (25% proc rate) and Level 5 (30% proc rate). Taking the skill to Level 6-7 becomes extremely expensive for only an extra 5% gain. 
 
 === "Cover Defense" 
@@ -250,8 +250,6 @@
     | 5                            | 20%  | 29%  | 40%  |
 
     </div>
-
-    - Values in this table may be off by 1% depending on how the game rounds.
 
 === "Magic Guard" 
 
@@ -294,7 +292,9 @@
     </div>
 
     - Checked when a hit would drop HP to 0. Only works while HP is above 1.
-    - The Luck part is rounded down to a whole number.
+    - Proc Chance % = `Base % + ⌊(Luck x Scaling Factor) / 100⌋`. The Luck part is rounded down.
+    - Example: Lv4 with 50 Luck = 9% + ⌊(50 x 10) / 100⌋ = 9% + 5% = 14%.
+    - Example: Lv4 with 47 Luck = 9% + ⌊(47 x 10) / 100⌋ = 9% + ⌊4.7⌋ = 9% + 4% = 13%.
 
 === "Way of the Knight" 
 
@@ -379,8 +379,8 @@
     
     </div>
 
-    - The game data also gives Stealth a Dexterity factor at every level, so higher Dexterity should raise the rate.
-    - The encounter roll is made on the server, so the exact formula can only be found by testing.
+    - The passive has a DEX scaling factor, so higher DEX should raise the frequency of Initiative battles.
+    - Encounter rolls are made on the server. We do not know the exact formula.
 
 === "Trap Disarm Master's Resolve" 
 
@@ -415,7 +415,6 @@
 
     - SUR Damage = `Damage x SUR Modifier` 
     - SUR damage modifier is 1.75x at Lv0. 
-    - No way to inherit to non-Thieves. Codexes are the only way to increase its level.
 
 ### Priest
 
@@ -502,13 +501,10 @@
             - For example, if the calculated MP Cost = 3.84, then the MP cost would be rounded down to 3.  
             - MP cost can never go below 1. 
         - Example 
-            - A 20 MP spell with Way of the Priest Lv7 = ⌊(20 x 65) / 100⌋ = 13 MP.
+            - A 20 MP spell with Way of the Priest Lv7 (R = 35) = ⌊(20 x (100 - 35)) / 100⌋ = ⌊1300 / 100⌋ = 13 MP.
         - Soft Cap 
             - If the total R from all sources goes above 55%, only 30% of the amount above 55 counts.
             - Way of the Priest alone (max 35%) never reaches the cap.
-        - Data 
-            - Base MP data from 63 spells from Lv1-7 against Lv1-7 Way of the Priest. Total of 441 data points. 
-            - The Way of the Mage uses the exact same formula. 
             
 ### Mage
 
@@ -574,7 +570,7 @@
             - For example, if the calculated MP Cost = 3.84, then the MP cost would be rounded down to 3.  
             - MP cost can never go below 1. 
         - Example 
-            - A 20 MP spell with Way of the Mage Lv7 = ⌊(20 x 65) / 100⌋ = 13 MP.
+            - A 20 MP spell with Way of the Priest Lv7 (R = 35) = ⌊(20 x (100 - 35)) / 100⌋ = ⌊1300 / 100⌋ = 13 MP.       
         - Soft Cap 
             - If the total R from all sources goes above 55%, only 30% of the amount above 55 counts.
             - Way of the Mage alone (max 35%) never reaches the cap.
@@ -610,12 +606,12 @@
     - Only activates on normal attacks. It is rolled per hit, so multi-hit gacha weapons like the Citrus-Blossom Hairpin (Yuzu) and Raven Daggers (Aldric) increase your chances.    
     - The Bare-Handed row is the full base value (the weapon value plus the bare-handed bonus).
     - Formula, step 1: Base Chance = `Table % + ⌊(DEX x 8) / 100⌋`. Every 100 DEX adds +8%.
-    - Formula, step 2: Final % = `(Enemy Critical Tolerance % / 100) x (Base Chance + (Luck Gap x 0.05))`
-        - Luck Gap = your Luck - the enemy's Luck, limited to -100 to +100.
+    - Formula, step 2: Final % = `(Enemy Critical Tolerance % / 100) x (Base Chance + ((Luck - 1) x 0.05))`
+        - Enemies have no Luck stat, so the game counts them as 1. The Luck part is `(Luck - 1) x 0.05`, up to a max of +5% (at 101 Luck or higher).
         - +2% if your attack's element is strong against the enemy, -2% if it is weak.
-    - Example: Lv7 with a weapon, 100 DEX, same Luck as the enemy, enemy tolerance 100% = 8 + 8 = 16%.
+    - Example: Lv7 with a weapon, 100 DEX, 50 Luck, enemy tolerance 100% = (100 / 100) x (8 + 8 + ((50 - 1) x 0.05)) = 8 + 8 + 2.45 = 18.45%.
     - Other
-        - Scales off Dexterity, and the Luck difference with the enemy also counts. 
+        - Scales off Dexterity, with a small bonus from Luck. 
         - There is no fixed cap. 
         - "Bare-handed" means not having a weapon equipped in either hand. 
     
@@ -632,11 +628,12 @@
 
     Mechanics
     
-    - Empty Husk rolls first, before the normal Evasion check. If it fails, the normal Evasion check still happens. It is completely independent.
-    - Testing suggested it only works on physical attacks, but the game code does not limit it to physical attacks. Needs a re-test against spells.
-    - Values are a fixed % and do not scale with any Trait. 
-    - Based on testing, the "No Armor" requirement means having no defensive gear equipped (Head, Hand, Body, Shield, Foot, Accessory). 
-    - Stacks with Concealment, which uses a similar mechanism.
+    - Empty Husk rolls first, before the normal Evasion check. If it fails, the normal Evasion check still happens.
+    - It is a flat % and does not scale with any stat.
+    - "Armor" means any equipped item that is not a weapon (Head, Hand, Body, Shield, Foot, or Accessory). The No Armor chance only applies when the unit has nothing equipped except weapons.
+    - Works alongside Concealment, which uses the same dodge effect. Each one rolls separately, and the attack is dodged if any of them succeeds. The chances do not add together.
+        - Combined chance = `100% - ((100% - Empty Husk %) x (100% - Concealment %))`
+        - Example: Empty Husk Lv7 with armor (20%) and Concealment Lv1 with armor (50%) = 100% - (80% x 50%) = 60%.
 
 === "Ninja Dual Wield" 
 
@@ -675,17 +672,17 @@
     - Formula: Bonus % = `⌈Table % x ((HP% - 5) / 95)⌉` (rounded up).
     - Example: Lv7 at 50% HP = ⌈20 x (45 / 95)⌉ = 10%.
     - Adds to your other damage bonuses (it is not multiplied on top of them). 
-    - Testing shows that the passive also applies to Spell damage. It is likely coded as a universal damage modifier versus ATK Power per its description. 
+    - Applies to all damage sources, including spells. 
 
 === "Essence of the Ninjato" 
 
     <div class="nofilter-table nosort-table" markdown>
     
-    | Effect    | Lv1 | 
-    |-----|------|
-    | Attack Ratio (damage calc) |  1.0 | 
-    | Evasion Ratio (damage calc) | 0.5 | 
-    | Surety from Evasion Ratio |  0.1 + 0.05 + 0.05 | 
+    | Effect                    | Lv1 | 
+    |---------------------------|--------------------|
+    | Attack Ratio              | 1.0                | 
+    | Evasion Ratio             | 0.5                | 
+    | Surety from Evasion Ratio | 0.1 + 0.05 + 0.05  | 
     
     </div>
     
@@ -697,7 +694,7 @@
         - ⌊EVA x 0.05⌋, up to 25
         - ⌊EVA x 0.05⌋, no cap
     - Example: 200 EVA = 15 + 10 + 10 = +35 Surety.
-    - The Surety bonus is added before the attack and removed at the end of the turn, so it does not pile up.
+    - The Surety bonus is added before the attack and removed at the end of the turn, it does not continue to stack.
 
 === "Gale" 
 
@@ -863,7 +860,7 @@
     
     </div> 
 
-    - Ranger uses a completely different damage formula that other classes. 
+    - Ranger uses a completely different damage formula than other classes. 
     - Formula: Effective Attack = `⌈(Attack Power x 0.50) + (Accuracy x Modifier)⌉` (rounded up). Modifier = 1.50 at Level 1.
     - The Attack power modifier is held constant at 0.50 for all levels. Only the Accuracy modifier increases. 
     - The Accuracy modifier goes up by exactly 2% per level, including Level 7 (1.62x).
@@ -899,9 +896,8 @@
 
 === "The Willow Snaps Back" 
 
-    - Learned at Monk Lv3. Monk-specific.
-    - **Parry:** when hit by a single-target physical attack, it has a chance to cut the damage taken. If the attack is close/mid-range, the Monk also counterattacks.
-    - **Counter:** when the Monk evades a single-target close/mid-range attack, it has a chance to counterattack.
+    - Parry: When hit by a single-target physical attack, it has a chance to cut the damage taken. 
+    - Counter: When the Monk evades a single-target close or mid-range attack, it has a chance to counterattack.
     - Counterattacks build Kindled Spirit.
     - The counterattack hits 1 enemy for 100% ATK + 10 per hit, using the weapon's hit count.
 
@@ -914,19 +910,24 @@
 
     </div>
 
-    - Counter chance also rises with Luck (Luck factor 8 at every level).
-    - The parry chance depends on the Monk's Dexterity and Luck against the enemy's Accuracy. The game's settings for it: base 15%, minimum 10%, maximum 95%.
+    - Counter chance also rises with Luck. The Luck factor is 8 at every level, which means +0.08% per point of Luck.
+        - Formula: Counter Chance % = `Base Chance + (Luck x 0.08)`. The decimal is kept.
+        - Example: Lv1 with 50 Luck = 20% + (50 x 0.08) = 20% + 4% = 24%.
+        - Example: Lv7 with 100 Luck = 35% + (100 x 0.08) = 35% + 8% = 43%.    
+    - The parry chance depends on the Monk's Dexterity and Luck against the enemy's Accuracy. Base 15%, minimum 10%, maximum 95%.
 
 === "Way of the Pressure Point" 
 
     - Learned at Monk Lv9. One level only. Monk-specific.
     - Gives normal attacks a chance to build Break, and raises the Break built by skills.
     - Building Break on the same enemy several times in a row gives less each time: 100% → 50% → 25%. This resets when that enemy takes an action.
-    - Broken enemies have lower Evasion.
-
+    - Broken enemies lose Evasion for 2 turns:
+        - Evasion -5 (flat) and -25% of base Evasion.
+    - Break is not permanent. It goes down by 5 at the start of each of the enemy's turns, and also slowly as time passes in battle.
+    - Each Break hit varies a little at random (90% to 110% of its normal amount). A critical hit builds 120%.
+    
 === "No Thought, No Delusion" 
 
-    - Learned at Monk Lv40.
     - At the start of the Monk's turn, it has a chance to cure one listed status.
 
     <div class="nofilter-table nosort-table" markdown>
@@ -942,7 +943,6 @@
 
 === "Secret Art of Energy Release" 
 
-    - Learned at Monk Lv53. Monk-specific.
     - Raises the damage of Energy Release Techniques (skills tagged "Rush", such as Thousandfold Ferocity).
 
     <div class="nofilter-table nosort-table" markdown>
@@ -955,7 +955,6 @@
 
 === "Lingering Break" 
 
-    - Learned at Monk Lv68. Monk-specific.
     - When an enemy becomes Broken, part of its Break stays on it afterwards.
 
     <div class="nofilter-table nosort-table" markdown>
