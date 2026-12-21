@@ -1030,7 +1030,7 @@
 		- Available after Labyrinth of Fordraig Exploration request (part 2) has been completed.
 
     === "Fight Details"
-		- Appears randomly in a Gold Chest on B4F. You can reach the Left Half of B4F by taking the harken to B3F and then taking the portal directly to the right. Alternatively, you can reach the top right portion of B4F by taking the harken to B2F and walking down the stairs to B3F, and taking the portal on (X:26, Y:13). Incorrect gold chests will yield a fight against a normal mimic that summons two Sahuagin Archers.
+		- Appears randomly in one of the Gold Chests on B4F (see map locations). You can reach the Left Half of B4F by taking the harken to B3F and then taking the portal directly to the right. Alternatively, you can reach the top right portion of B4F by taking the harken to B2F and walking down the stairs to B3F, and taking the portal on (X:26, Y:13). Incorrect gold chests will yield a fight against a normal mimic that summons two Sahuagin Archers.
 		- The Golden Mimic will summon a Minotaur alongside it at the start of combat. Both of them can be BATILGREF'd and Chilled.
 		- the Golden Mimic starts with 1 action a turn, but after taking enough damage will gain a permanent MAG buff and begin taking 2 actions a turn. Upon further taking damage will gain a permanent ATK buff and begin taking 3 actions a turn.
 		- Sadly, only drops a 3* relic if the applicable form shows up.
