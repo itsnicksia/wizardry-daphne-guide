@@ -927,7 +927,7 @@
 		- If Snow Wolves are killed, Snow Wolf Leader can re-summon all 3, and then also buff the entire team with a weak ACC/EVA/ATK buff.
 
     === "Map R5"
-        <!-- ![](./img/.png) -->
+        ![](./img/beasts-with-no-master-loc.jpg)
 
 ??? danger "Stench-Ridden Old Ape - R8 - 1800 Medals"
 
@@ -949,7 +949,7 @@
 		- Extremely recommended to bring Priests with at least LATUMOFIS 5, Knight for All Around Cover, and a Mage(s) to defeat all the Creeping Cruds ASAP.
 
     === "Map R8"
-        <!-- ![](./img/.png) -->
+        ![](./img/stench-ridden-old-ape-loc.jpg)
 
 ??? danger "Those who Imperil Honor - R9 - 1755 Medals"
 
@@ -969,7 +969,7 @@
 		- It's very recommended to bring multiple Mages to cast LA-spells to instantly wipe the entire field before they go. If not, it's recommended to bring a Knight with Line Cover and a Priest for MAKALKI.
 
     === "Map R9"
-        <!-- ![](./img/.png) -->
+        ![](./img/those-who-imperil-honor-loc.jpg)
 
 ??? danger "Rock-Crushing Colossus - Bigfoot Cave - 2000 Medals"
 
@@ -991,7 +991,7 @@
 
 
     === "Map Bigfoot Cave"
-        <!-- ![](./img/.png) -->
+        ![](./img/rock-crushing-colossus-loc.jpg)
 
 ??? danger "Dealer of Donnabelle - Cave of Flowers B2F - 1380 Medals"
 
@@ -1014,7 +1014,7 @@
 		- It's recommended to bring a mage that can cast MADALTO in order to freeze these enemies to be able to hit them. 2H Maces/Magic/Rangers aren't necessary but can help clear out ninjas quickly.
 
     === "Map Cave of Flowers B2F"
-        <!-- ![](./img/.png) -->
+        ![](./img/dealer-of-donnabelle-loc.jpg)
 
 ??? danger "Raider Eater - Labyrinth of Fordraig B4F - 1900 Medals"
 
@@ -1036,7 +1036,7 @@
 		- Sadly, only drops a 3* relic if the applicable form shows up.
 
     === "Map Labyrinth of Fordraig B4F"
-        <!-- ![](./img/.png) -->
+        ![](./img/raider-eater-loc.jpg)
 
 ??? danger "Gettou, the Man-Slaying Raksha - Island of the Wailing Oni B3F - 2320 Medals"
 
@@ -1057,7 +1057,7 @@
 		- The fight is very similar to the Sword Fiend fight, except that this time it's very unfeasible to dodge Gettou. In addition, they have enhanced targetting and will attempt to target the last DPS that attacked.
 
     === "Map Island of the Wailing Oni B3F"
-        <!-- ![](./img/.png) -->
+        ![](./img/gettou-the-man-slaying-rakshasa-loc.jpg)
 
 ## Bounty Medal Exchange Shop
 
