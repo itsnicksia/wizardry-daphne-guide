@@ -65,9 +65,9 @@ def define_env(env):
         
     @env.macro
     def get_equip_table_quicklist(armor_or_weapon, itemtype):
-        equipcols = range(2,60)
+     #   equipcols = range(2,60)
         eqdata = pd_read_csv(f'./data/{armor_or_weapon}.csv',
-                              usecols=equipcols, 
+                          #    usecols=equipcols, 
                               dtype='str',
                               skip_blank_lines=True)
         eqdata = eqdata.fillna('')
@@ -76,12 +76,12 @@ def define_env(env):
 
     @env.macro
     def get_equip_table_formatted(armor_or_weapon, itemtype):
-        equipcols = range(2,60) # skip first two columns just used for spreadsheet to create csv
+       # equipcols = range(2,60) # skip first two columns just used for spreadsheet to create csv
 
         # read google sheet csv. all elements processed as strings for display
         # and ignore any blank lines between sections.
         eqdata = pd_read_csv(f'./data/{armor_or_weapon}.csv',
-                              usecols=equipcols,
+                          #    usecols=equipcols,
                               dtype='str', 
                               skip_blank_lines=True,
                               index_col=False)
@@ -95,16 +95,9 @@ def define_env(env):
         # blank any empty cells
         eqdata = eqdata.fillna('') 
 
-        # drop all but requested type
-        eqdata = eqdata.drop(eqdata.iloc[:,0:1],axis=1) 
-
         # name the id column for later use keeping things sorted
         eqdata.index.name = 'itemnumber'
         itemcount = len(eqdata.index)
-      
-        # Get headers from the dataframe
-        headers_to_use = eqdata.iloc[:,:16].columns  #Index object    
-        html_headers = pd.DataFrame(headers_to_use).T.to_html(index=False, header=False)
 
         # get titles, details, and attribdata 
         unstackedcols = ['Compendium Number', 'Item Name', 'Traits / Special Effects']
@@ -115,7 +108,8 @@ def define_env(env):
             stackedcols = ['Rank', 'Armor Type', 'Buy Price', 'Sell Price']        
 
         attribnames = ['ATK', 'MAG', 'DIV', 'DEF', 'MDEF',
-                       'ASPD', 'ACC', 'SUR', 'EVA', 'RES']
+                       'ASPD', 'ACC', 'SUR', 'EVA', 'RES',
+                       'SEV', 'DET', 'DIS', 'EVTR']
 
         rename_cols = ['TEMP0', 'TEMP5', 'TEMP10', 'TEMP15']
 
@@ -153,7 +147,7 @@ def define_env(env):
                
             eqdata = eqdata.reset_index(drop=True)
 
-        # blank any empty cells
+        # blank any new empty cells
         eqdata = eqdata.fillna('') 
 
         return eqdata
