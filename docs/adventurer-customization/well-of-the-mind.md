@@ -70,7 +70,7 @@ The following table gives you details about the Lamps that unlock more of the We
 | <span style="color: yellow">DEX 1</span>       | 4 |  2 |  4th District - Boulevard. After solving the drowning water god statue trap, go back to town and something will have changed in the Well of the Mind | 5 |
 | <span style="color: yellow">DEX 2</span>       | 1 |  3 |  Get the "Good" Ending in Guarda Fortress Abyss  | 15 |
 | <span style="color: #877698">SHADOW</span>      | 1 |  3 |  Complete the 2nd Part of the [Plot of the Sand Shadow Quest](../events/plot-of-the-sand-shadow/plot-of-the-sand-shadow.md#guide-for-2nd-part)  | 14 |
-| <span style="color: #990000">HONOR</span>   |    3   |  4 | Complete the 2nd Part of the [Vendetta on the Island of the Wailing Oni Quest](../events/vendetta-on-the-island-of-the-wailing-oni/vendetta-on-the-island-of-the-wailing-oni.md#guide-for-2nd-part) | 21 |
+| <span style="color: #990000">HONOR</span>   |    3   |  4 | Complete the 2nd Part of the [Vendetta on the Island of the Wailing Oni Quest](../events/vendetta-on-the-island-of-the-wailing-oni/vendetta-on-the-island-of-the-wailing-oni.md#guide-for-rock-heart-style-dojo-second-part) | 21 |
 | <span style="color: green">NATURE</span> |   3   |  4 | Complete the Ranger Work Quest | 18 |
 | <span style="color: MediumOrchid">LUCK 1</span>  |   1   |  1 |  Get the perfect ending (+Albano quest) in Beginning Abyss  | 3 |
 | <span style="color: MediumOrchid">LUCK 2</span>  |   1   |  2 |  Save [Bonnie and Clyde](../abyss-guides/2-port-town-grand-legion/requests.md#delivering-chamomile-for-the-dead) | 8 |

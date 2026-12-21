@@ -405,7 +405,7 @@
                 - Priests
                     - Bringing 2 Priests is recommended since you will need to remove debuffs with Abit (ideally, Abit 2, Daniel's potential inherit) and recover from row attacks with Madios
                     - If any of your DPS are cross-classed with Priest (MC, Abenius, Bugen, Gerulf, etc.) they can also spot heal (put a 2H staff in their inventory) or help clear debuffs, especially Batilgref 
-                - Once the Evil Eyes are dead it is critical to kill the Witch as quickly as possible with FPS or your strongest attacks before she begins her cycle of 2x Mentual Unity into a LA- spell. If you brought Yuzaki now is the time to use Hue 1-3   
+                - Once the Evil Eyes are dead it is critical to kill the Witch as quickly as possible with FPS or your strongest attacks before she begins her cycle of 2x Mentual Unity into a LA- spell. If you brought Yuzunamiki now is the time to use Hue 1-3   
                 - If you cannot kill her in 1 round, then: 
                     - Bring a Knight and use Knight's Defense to reduce her spell damage by 50%; make sure they move last in your turn order
                     - Cortu spell + Cortu scroll stack for additional spell damage mitigation
@@ -419,7 +419,7 @@
                     - High-level skills (Heavy Attack 5-7, Decisive Torso Strike 3-5, Hue 3-5, All-Out Strike, Shedding etc.)
                 - The Witch has extremely low HP (~8,000) and can be killed with ranged weapons if your team is sufficiently powerful
                 - The goal is maximum damage. You can bring 5 DPS + 1 Priest or 6 DPS + recovery items to deal with the 2 Evil Eyes afterwards 
-                - The downside of bringing Yuzaki is that while Hue 3-5 is powerful it may not hit the Witch at all, but is useful for killing the Evil Eyes
+                - The downside of bringing Yuzunamiki is that while Hue 3-5 is powerful it may not hit the Witch at all, but is useful for killing the Evil Eyes
                 - If you do not have highly leveled skills, then it is possible to kill her with multiple Fighters using All-Out Strike
                 - Speed strats like using Chrono 1-2, Shedding, Porto, Batilgref, etc. are less useful since it is likely the Witch will get at least 1 LA- spell off before they go into effect on the next turn
 
@@ -484,7 +484,7 @@
                 - Priests
                     - Bringing 2 Priests is recommended since you will need to remove debuffs with Abit (ideally, Abit 2, Daniel's potential inherit) and recover from row attacks with Madios
                     - If any of your DPS are cross-classed with Priest (MC, Abenius, Bugen, Gerulf, etc.) they can also spot heal (put a 2H staff in their inventory) or help clear debuffs, especially Batilgref 
-                - Once the Evil Eyes are dead it is critical to kill the Witch as quickly as possible with FPS or your strongest attacks before she begins her cycle of 2x Mentual Unity into a LA- spell. If you brought Yuzaki now is the time to use Hue 1-3   
+                - Once the Evil Eyes are dead it is critical to kill the Witch as quickly as possible with FPS or your strongest attacks before she begins her cycle of 2x Mentual Unity into a LA- spell. If you brought Yuzunamiki now is the time to use Hue 1-3   
                 - If you cannot kill her in 1 round, then: 
                     - Bring a Knight and use Knight's Defense to reduce her spell damage by 50%; make sure they move last in your turn order
                     - Cortu spell + Cortu scroll stack for additional spell damage mitigation
@@ -498,7 +498,7 @@
                     - High-level skills (Heavy Attack 5-7, Decisive Torso Strike 3-5, Hue 3-5, All-Out Strike, Shedding etc.)
                 - The Witch has extremely low HP (~8,000) and can be killed with ranged weapons if your team is sufficiently powerful
                 - The goal is maximum damage. You can bring 5 DPS + 1 Priest or 6 DPS + recovery items to deal with the 2 Evil Eyes afterwards 
-                - The downside of bringing Yuzaki is that while Hue 3-5 is powerful it may not hit the Witch at all, but is useful for killing the Evil Eyes
+                - The downside of bringing Yuzunamiki is that while Hue 3-5 is powerful it may not hit the Witch at all, but is useful for killing the Evil Eyes
                 - If you do not have highly leveled skills, then it is possible to kill her with multiple Fighters using All-Out Strike
                 - Speed strats like using Chrono 1-2, Shedding, Porto, Batilgref, etc. are less useful since it is likely the Witch will get at least 1 LA- spell off before they go into effect on the next turn
     
@@ -565,7 +565,7 @@
                 - Priests
                     - Bringing 2 Priests is recommended since you will need to remove debuffs with Abit (ideally, Abit 2, Daniel's potential inherit) and recover from row attacks with Madios
                     - If any of your DPS are cross-classed with Priest (MC, Abenius, Bugen, Gerulf, etc.) they can also spot heal (put a 2H staff in their inventory) or help clear debuffs, especially Batilgref 
-                - Once the Evil Eyes are dead it is critical to kill the Witch as quickly as possible with FPS or your strongest attacks before she begins her cycle of 2x Mentual Unity into a LA- spell. If you brought Yuzaki now is the time to use Hue 1-3   
+                - Once the Evil Eyes are dead it is critical to kill the Witch as quickly as possible with FPS or your strongest attacks before she begins her cycle of 2x Mentual Unity into a LA- spell. If you brought Yuzunamiki now is the time to use Hue 1-3   
                 - If you cannot kill her in 1 round, then: 
                     - Bring a Knight and use Knight's Defense to reduce her spell damage by 50%; make sure they move last in your turn order
                     - Cortu spell + Cortu scroll stack for additional spell damage mitigation
@@ -579,7 +579,7 @@
                     - High-level skills (Heavy Attack 5-7, Decisive Torso Strike 3-5, Hue 3-5, All-Out Strike, Shedding etc.)
                 - The Witch has extremely low HP (~8,000) and can be killed with ranged weapons if your team is sufficiently powerful
                 - The goal is maximum damage. You can bring 5 DPS + 1 Priest or 6 DPS + recovery items to deal with the 2 Evil Eyes afterwards 
-                - The downside of bringing Yuzaki is that while Hue 3-5 is powerful it may not hit the Witch at all, but is useful for killing the Evil Eyes
+                - The downside of bringing Yuzunamiki is that while Hue 3-5 is powerful it may not hit the Witch at all, but is useful for killing the Evil Eyes
                 - If you do not have highly leveled skills, then it is possible to kill her with multiple Fighters using All-Out Strike
                 - Speed strats like using Chrono 1-2, Shedding, Porto, Batilgref, etc. are less useful since it is likely the Witch will get at least 1 LA- spell off before they go into effect on the next turn
 
@@ -768,7 +768,7 @@
                 - Priests
                     - Bringing 2 Priests is recommended since you will need to remove debuffs with Abit (ideally, Abit 2, Daniel's potential inherit) and recover from row attacks with Madios
                     - If any of your DPS are cross-classed with Priest (MC, Abenius, Bugen, Gerulf, etc.) they can also spot heal (put a 2H staff in their inventory) or help clear debuffs, especially Batilgref 
-                - Once the Evil Eyes are dead it is critical to kill the Witch as quickly as possible with FPS or your strongest attacks before she begins her cycle of 2x Mentual Unity into a LA- spell. If you brought Yuzaki now is the time to use Hue 1-3   
+                - Once the Evil Eyes are dead it is critical to kill the Witch as quickly as possible with FPS or your strongest attacks before she begins her cycle of 2x Mentual Unity into a LA- spell. If you brought Yuzunamiki now is the time to use Hue 1-3   
                 - If you cannot kill her in 1 round, then: 
                     - Bring a Knight and use Knight's Defense to reduce her spell damage by 50%; make sure they move last in your turn order
                     - Cortu spell + Cortu scroll stack for additional spell damage mitigation
@@ -782,7 +782,7 @@
                     - High-level skills (Heavy Attack 5-7, Decisive Torso Strike 3-5, Hue 3-5, All-Out Strike, Shedding etc.)
                 - The Witch has extremely low HP (~8,000) and can be killed with ranged weapons if your team is sufficiently powerful
                 - The goal is maximum damage. You can bring 5 DPS + 1 Priest or 6 DPS + recovery items to deal with the 2 Evil Eyes afterwards 
-                - The downside of bringing Yuzaki is that while Hue 3-5 is powerful it may not hit the Witch at all, but is useful for killing the Evil Eyes
+                - The downside of bringing Yuzunamiki is that while Hue 3-5 is powerful it may not hit the Witch at all, but is useful for killing the Evil Eyes
                 - If you do not have highly leveled skills, then it is possible to kill her with multiple Fighters using All-Out Strike
                 - Speed strats like using Chrono 1-2, Shedding, Porto, Batilgref, etc. are less useful since it is likely the Witch will get at least 1 LA- spell off before they go into effect on the next turn
     
@@ -866,7 +866,7 @@
                 - Priests
                     - Bringing 2 Priests is recommended since you will need to remove debuffs with Abit (ideally, Abit 2, Daniel's potential inherit) and recover from row attacks with Madios
                     - If any of your DPS are cross-classed with Priest (MC, Abenius, Bugen, Gerulf, etc.) they can also spot heal (put a 2H staff in their inventory) or help clear debuffs, especially Batilgref 
-                - Once the Evil Eyes are dead it is critical to kill the Witch as quickly as possible with FPS or your strongest attacks before she begins her cycle of 2x Mentual Unity into a LA- spell. If you brought Yuzaki now is the time to use Hue 1-3   
+                - Once the Evil Eyes are dead it is critical to kill the Witch as quickly as possible with FPS or your strongest attacks before she begins her cycle of 2x Mentual Unity into a LA- spell. If you brought Yuzunamiki now is the time to use Hue 1-3   
                 - If you cannot kill her in 1 round, then: 
                     - Bring a Knight and use Knight's Defense to reduce her spell damage by 50%; make sure they move last in your turn order
                     - Cortu spell + Cortu scroll stack for additional spell damage mitigation
@@ -880,7 +880,7 @@
                     - High-level skills (Heavy Attack 5-7, Decisive Torso Strike 3-5, Hue 3-5, All-Out Strike, Shedding etc.)
                 - The Witch has extremely low HP (~8,000) and can be killed with ranged weapons if your team is sufficiently powerful
                 - The goal is maximum damage. You can bring 5 DPS + 1 Priest or 6 DPS + recovery items to deal with the 2 Evil Eyes afterwards 
-                - The downside of bringing Yuzaki is that while Hue 3-5 is powerful it may not hit the Witch at all, but is useful for killing the Evil Eyes
+                - The downside of bringing Yuzunamiki is that while Hue 3-5 is powerful it may not hit the Witch at all, but is useful for killing the Evil Eyes
                 - If you do not have highly leveled skills, then it is possible to kill her with multiple Fighters using All-Out Strike
                 - Speed strats like using Chrono 1-2, Shedding, Porto, Batilgref, etc. are less useful since it is likely the Witch will get at least 1 LA- spell off before they go into effect on the next turn
 
