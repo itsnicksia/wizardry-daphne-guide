@@ -911,7 +911,7 @@
 ??? danger "Beasts with No Master - R5 - 1930 Medals"
 
     === "Wanted Poster" 
-        <!-- ![](./img/.png) -->
+        ![](./img/beasts-no-master-poster.jpg)
 
     === "Bounty Details"
 		- Stationary, appears on minimap.
@@ -932,7 +932,7 @@
 ??? danger "Stench-Ridden Old Ape - R8 - 1800 Medals"
 
     === "Wanted Poster" 
-        <!-- ![](./img/.png) -->
+        ![](./img/stench-ridden-old-ape-poster.jpg)
 
     === "Bounty Details"
 		- Stationary, does not appear on minimap until you get close.
@@ -954,7 +954,7 @@
 ??? danger "Those who Imperil Honor - R9 - 1755 Medals"
 
     === "Wanted Poster" 
-        <!-- ![](./img/.png) -->
+        ![](./img/those-who-imperil-honor-poster.jpg)
 
     === "Bounty Details"
 		- Stationary, appears as an NPC on the map.
@@ -974,7 +974,7 @@
 ??? danger "Rock-Crushing Colossus - Bigfoot Cave - 2000 Medals"
 
     === "Wanted Poster" 
-        <!-- ![](./img/.png) -->
+        ![](./img/rock-crushing-colossus-poster.jpg)
 
     === "Bounty Details"
 		- Stationary, appears on minimap.
@@ -993,10 +993,10 @@
     === "Map Bigfoot Cave"
         <!-- ![](./img/.png) -->
 
-??? danger "Dealer of Donabelle - Cave of Flowers B2F - 1380 Medals"
+??? danger "Dealer of Donnabelle - Cave of Flowers B2F - 1380 Medals"
 
     === "Wanted Poster" 
-        <!-- ![](./img/.png) -->
+        ![](./img/dealer-of-donnabelle-poster.jpg)
 
     === "Bounty Details"
 		- Stationary, appears as an NPC on map.
@@ -1019,7 +1019,7 @@
 ??? danger "Raider Eater - Labyrinth of Fordraig B4F - 1900 Medals"
 
     === "Wanted Poster" 
-        <!-- ![](./img/.png) -->
+        ![](./img/raider-eater-poster.jpg)
 
     === "Bounty Details"
 		- Stationary-ish, appears as a random chest (gold chest) on the map.
@@ -1041,7 +1041,7 @@
 ??? danger "Gettou, the Man-Slaying Raksha - Island of the Wailing Oni B3F - 2320 Medals"
 
     === "Wanted Poster" 
-        <!-- ![](./img/.png) -->
+        ![](./img/gettou-the-man-slaying-rakshasa-poster.jpg)
 
     === "Bounty Details"
 		- Stationary, appears as an NPC on the map.
