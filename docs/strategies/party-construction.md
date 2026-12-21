@@ -364,6 +364,21 @@ These are some parties I have personally and successfully used to clear progress
             - MC (Samurai or Priest or Mage)
             - Phyllisia (Healer)
 
+??? note "Monk Release"
+
+    - Front Row
+        - Shiou (Samurai/Fighter)
+        - Shamati (Monk)
+        - Lana (Knight/Fighter)
+    - Back Row
+        - MC (Samurai or Priest or Mage or Ranger)
+        - Phyllisia (Healer)
+        - Shelirionach (Mage/Priest)
+    - Conditional swap-ins
+        - Linaria (Thief/Ranger)
+        - Alice (Priest/Mage)
+        - Yuzunamiki (Ranger/Ninja)
+
 ### Additional Considerations
 
 Now that you've decided on your party formation, there are two other major components. Equipment and Skill Inheritance.
