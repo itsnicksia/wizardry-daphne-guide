@@ -570,7 +570,7 @@
             - For example, if the calculated MP Cost = 3.84, then the MP cost would be rounded down to 3.  
             - MP cost can never go below 1. 
         - Example 
-            - A 20 MP spell with Way of the Priest Lv7 (R = 35) = ⌊(20 x (100 - 35)) / 100⌋ = ⌊1300 / 100⌋ = 13 MP.       
+            - A 20 MP spell with Way of the Mage Lv7 (R = 35) = ⌊(20 x (100 - 35)) / 100⌋ = ⌊1300 / 100⌋ = 13 MP.       
         - Soft Cap 
             - If the total R from all sources goes above 55%, only 30% of the amount above 55 counts.
             - Way of the Mage alone (max 35%) never reaches the cap.
