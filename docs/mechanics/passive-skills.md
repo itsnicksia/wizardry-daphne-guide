@@ -71,7 +71,7 @@
 
         </div>
 
-        - Applies to only Dagger, Sword, Axe, Staff, Blunt, Throwing, Ninjato, and Katana.
+        - Applies to only Dagger, Sword, Axe, Staff, Blunt, Throwing Ninja Tool, Ninjato, and Katana.
     
     === "2H Weapon" 
 
@@ -97,11 +97,28 @@
     </div>
 
     - Only procs after successfuly evading an enemy attack. Must be equipped with a close or mid-ranged weapon. 
-    - Table values are the base proc chance and does not include the scaling bonus for Luck. 
-    - Best estimate is that the Luck contribution is Luck/10. 
+    - Only single-target or random-target attacks can be countered.
+    - Table values are the base proc chance and do not include the Luck bonus. 
+    - Formula: Proc Chance % = `Base + (Luck x 0.08)`
+    - Example: Lv1 with 50 Luck = 15 + 4 = 19%. 
 
 
 === "Follow-Up Attack" 
+
+    <div class="nofilter-table nosort-table" markdown>
+
+    |                   | Lv1 | Lv2     | Lv3     | Lv4     | Lv5      | Lv6      | Lv7      |
+    |:------------------|-----|---------|---------|---------|----------|----------|----------|
+    | Proc Chance       | 5   | 1 (6)   | 2 (8)   | 1 (9)   | 2 (11)   | 1 (12)   | 3 (15)   |
+
+    </div>
+
+    - Only procs on basic attacks. Adds one extra hit to that attack.
+    - +6% proc chance when a two-handed weapon is equipped.
+    - Table values are the base proc chance and do not include the Luck or two-handed bonus.
+    - Formula: Proc Chance % = `Base + (Luck x 0.08) + 6 (two-handed only)`
+    - Example: Lv1 with 50 Luck and a two-handed weapon = 5 + 4 + 6 = 15%.
+
 
 === "Way of the Warrior"
 
@@ -154,29 +171,28 @@
 
     === "Data Accuracy" 
 
-        - The Knight class has the largest number of passives that scale off of Luck. Passives with a proc chance % that scale off of a Trait are the most difficult to test. 
-        - For testing we used low Luck units to approximate the Base %, which is what you see in the tables. Your actual rates will be higher, view these as minimum values. 
-        - The [Scaling Factor] is inferred from collected data, but we do know there is a significant jump (almost 2x) at level 4 for every single skill or passive that scales off of a Trait for its effect. 
+        - The Knight class has the largest number of passives that scale off of Luck.
+        - The Base % and Scaling Factor values in the tables come from the game data.
+        - Recovery, Unyielding Will to Fight, and Way of the Knight scale with Luck. Cover Defense and Behind Cover do not.
+        - The Scaling Factor does not change at Level 4. Recovery and Way of the Knight double it at Level 7. Unyielding stays the same at all levels.
 
     === "Components" 
     
-        - Assumptions
-            - Base % when Trait = 0  
-            - Scaling % based on unit's Luck stat
-            - Actual % = [Base %] + [Scaling %]
-        - Scaling % 
-            - Scaling % = ([Unit's Luck] x [Scaling Factor])/100
-            - The [Scaling Factor] estimate for Lv 1-3 is 35% and Lv 4-7 is 70%
+        - Actual % = [Base %] + [Scaling %]
+        - Scaling % = ([Unit's Luck] x [Scaling Factor]) / 100
+        - Use the Scaling Factor as a plain number in the formula (40% → 40).
+        - The roll succeeds when Actual % is higher than a random number from 0 to 99.
+        - Unyielding Will to Fight rounds the Scaling % down to a whole number. The others keep the decimal.
 
-    === "Example - Cover Defense" 
+    === "Example - Recovery" 
     
         - Assumptions
             - Unit with 50 Luck 
             - Skill Level 4 
         - Calculation
-            - Base % at Lv 4 = 9%
-            - Scaling % at Lv 4 = ([50] x [70%])/100 = 35%
-            - Actual % = [Base %] + [Scaling %] = 9% + 35% = 44%
+            - Base % at Lv 4 = 26%
+            - Scaling % at Lv 4 = ([50] x [40]) / 100 = 20%
+            - Actual % = [Base %] + [Scaling %] = 26% + 20% = 46%
 
 === "Assault Guard" 
 
@@ -185,11 +201,13 @@
     |                    | Lv1 | Lv2    | Lv3    | Lv4    | Lv5    | Lv6    | Lv7    |
     |:-------------------|-----|--------|--------|--------|--------|--------|--------|
     | Defense            |  30 | 5 (35) | 7 (42) | 5 (47) | 6 (53) | 4 (57) | 5 (62) |
+    | Defense %          | 30% | 30%    | 35%    | 35%    | 40%    | 40%    | 40%    |
     | Duration (turns) &emsp; &emsp; &emsp; &emsp; &emsp;    |   2 |      2 |      2 |      2 |      2 |      2 |      3 |
 
     </div> 
 
     - Triggers on an ambush and lasts for 2 turns with an additional turn gained at Level 7. 
+    - Gives both a flat Defense bonus and a % of base Defense.
     - Inherited from Barbara. 
 
 === "Behind Cover" 
@@ -213,10 +231,27 @@
 
     |                    | Lv1 | Lv2 | Lv3 | Lv4 | Lv5  | Lv6 | Lv7 |
     |--------------------|-----|-----|-----|-----|------|-----|-----|
-    | Base Proc Chance % &emsp; &emsp; &emsp; &emsp; | 5%  | 6%  | 8%  | 9%  | 12%  | 14% | 18% |
-    | Scaling Factor     | 35%  | 35%  | 35%  | 70%  | 70%  | 70% | 70% |
+    | Proc Value &emsp; &emsp; &emsp; &emsp; | 100 | 113 | 130 | 143 | 160  | 173 | 198 |
 
     </div>
+
+    - Only works while the Knight is covering allies.
+    - Proc Chance % = `Proc Value / (Number of Allies Covered)`. Guaranteed when the result is 100 or more.
+    - On a proc, the Knight Guards for 1 turn and takes half damage.
+    - Luck does not affect the chance.
+
+    <div class="nofilter-table nosort-table" markdown>
+
+    | Allies Covered &emsp; &emsp; | Lv1  | Lv4  | Lv7  |
+    |:-----------------------------|------|------|------|
+    | 1                            | 100% | 100% | 100% |
+    | 2                            | 50%  | 72%  | 99%  |
+    | 3                            | 33%  | 48%  | 66%  |
+    | 5                            | 20%  | 29%  | 40%  |
+
+    </div>
+
+    - Values in this table may be off by 1% depending on how the game rounds.
 
 === "Magic Guard" 
 
@@ -238,10 +273,14 @@
     |                    | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 | Lv6 | Lv7 |
     |--------------------|-----|-----|-----|-----|-----|-----|-----|
     | Base Proc Chance % &emsp; &emsp; &emsp; | 15% | 18% | 23% | 26% | 31% | 35% | 40% |
-    | Scaling Factor     | 35%  | 35%  | 35%  | 70%  | 70%  | 70% | 70% |
+    | Scaling Factor     | 40%  | 40%  | 40%  | 40%  | 40%  | 40% | 80% |
 
 
     </div> 
+
+    - Proc Chance % = `Base % + ((Luck x Scaling Factor) / 100)`. The decimal is kept.
+    - Example: Lv1 with 50 Luck = 15% + ((50 x 40) / 100) = 15% + 20% = 35%.
+    - Example: Lv7 with 50 Luck = 40% + ((50 x 80) / 100) = 40% + 40% = 80%.
 
 === "Unyielding Will to Fight" 
 
@@ -250,19 +289,34 @@
     |                    | Lv1 | Lv2 | Lv3 | Lv4 | Lv5  | Lv6 | Lv7 |
     |--------------------|-----|-----|-----|-----|------|-----|-----|
     | Base Proc Chance % &emsp; &emsp; &emsp; &emsp; | 5%  | 6%  | 8%  | 9%  | 12%  | 14% | 18% |
-    | Scaling Factor     | 35%  | 35%  | 35%  | 70%  | 70%  | 70% | 70% |
+    | Scaling Factor     | 10%  | 10%  | 10%  | 10%  | 10%  | 10% | 10% |
 
     </div>
+
+    - Checked when a hit would drop HP to 0. Only works while HP is above 1.
+    - The Luck part is rounded down to a whole number.
 
 === "Way of the Knight" 
 
     === "Skill Levels"
 
-        - Forthcoming.
+        <div class="nofilter-table nosort-table" markdown>
+
+        |                    | Lv1  | Lv2  | Lv3  | Lv4  | Lv5  | Lv6  | Lv7  |
+        |--------------------|------|------|------|------|------|------|------|
+        | Base Proc Chance % &emsp; &emsp; &emsp; | 6%   | 7%   | 9%   | 10%  | 13%  | 15%  | 20%  |
+        | Scaling Factor     | 40%  | 40%  | 40%  | 40%  | 40%  | 40%  | 80%  |
+        | Damage Taken       | -50% | -50% | -50% | -50% | -50% | -50% | -60% |
+
+        </div>
 
     === "Details" 
 
-        - Forthcoming. 
+        - When the Knight takes damage, there is a chance to cut it by 50% (60% at Level 7).
+        - Proc Chance % = `Base % + ((Luck x Scaling Factor) / 100)`. The decimal is kept.
+        - Example: Lv4 with 50 Luck = 10% + 20% = 30%.
+        - Stacks with other damage reduction. Reductions of this kind add together, then Guard (from Cover Defense) halves the result again.
+        - Example: Way of the Knight Lv1 (-50%) plus Guard = Knight takes 25% damage. 
 
 ### Thief
 
@@ -293,12 +347,11 @@
 
     |                   | Lv1 | Lv2    | Lv3   | Lv4    | Lv5    | Lv6   | Lv7    |
     |:------------------|-----|--------|-------|--------|--------|-------|--------|
-    | Surety &emsp; &emsp; &emsp; &emsp; &emsp; &emsp;            | 10  | 2 (12) | 3 (15)| 2 (17) | 3 (20) | 2 (23) | 2 (25) |
+    | Surety &emsp; &emsp; &emsp; &emsp; &emsp; &emsp;            | 10  | 2 (12) | 3 (15)| 2 (17) | 3 (20) | 3 (23) | 2 (25) |
 
     </div>
 
-    - Only procs if an enemy is debuffed or has a status ailment. 
-    - There is a risk that the translation is incorrect and it is only active when an enemy is debuffed. We have noticed inconsistencies with status ailments.
+    - Only procs if an enemy is debuffed or has a status ailment. Either one counts.
 
 === "Nose for Wealth" 
 
@@ -322,8 +375,12 @@
     |                   | Lv1 | Lv2    | Lv3    | Lv4    | Lv5    | Lv6    | Lv7    |
     |:------------------|-----|--------|--------|--------|--------|--------|--------|
     | Initiative Rate &emsp; &emsp; &emsp; &emsp; &emsp; &emsp;   |  2  | 1 (3)  | 2 (5)  | 1 (6)  | 2 (8)  | 1 (9)  | 2 (11) |
+    | Dexterity Factor  |  2  | 4      | 8      | 12     | 16     | 20     | 25     |
     
     </div>
+
+    - The game data also gives Stealth a Dexterity factor at every level, so higher Dexterity should raise the rate.
+    - The encounter roll is made on the server, so the exact formula can only be found by testing.
 
 === "Trap Disarm Master's Resolve" 
 
@@ -336,7 +393,13 @@
     </div> 
 
     - Borderline usefulness in A3 if your primary chest opener is struggling and getting Trapophobia frequently. 
-    - Based on testing through Level 4 it seems like a flat +5% per level. 
+    - Chance to cure the user's Trapophobia when an ally successfully disarms a trap.
+    - Flat +5% per level through Level 7. 
+
+=== "Treasure Master" 
+
+    - Straight forward passive with only one level. 
+    - Gives +1 attempt at disarming a chest trap. 
 
 === "Way of the Thief" 
 
@@ -379,6 +442,8 @@
     </div>
     
     - The table shows the % of PIE added to ATK Power.
+    - Formula: ATK Bonus = `⌊(PIE x % PIE Added) / 100⌋` (rounded down). There is no cap.
+    - Example: Lv7 with 80 PIE = ⌊(80 x 50) / 100⌋ = +40 ATK.
 
 === "Sacred Blessing" 
 
@@ -414,30 +479,35 @@
         <div class="nofilter-table nosort-table" markdown>
         
         | MP Reduction % &emsp; &emsp; &emsp;            | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 | Lv6 | Lv7 | 
-        |:--------------------------|-----|- ---|-----|-- --|-----|-----|-----|
+        |:--------------------------|-----|-----|-----|-----|-----|-----|-----|
         | Per Level                 | 10% | 4%  | 4%  | 4%  | 4%  | 4%  | 5%  |    
         | Total                     | 10% | 14% | 18% | 22% | 26% | 30% | 35% |    
 
         </div>
 
         - 10% reduction at Level 1. 
-        - All subsequent levels are an additional 4% and 5% at Level 1. 
+        - All subsequent levels are an additional 4%, and 5% at Level 7. 
+        - Only reduces the MP cost of restoration and support spells.
         - To calculate the exact value of a spell at different levels of the passive see the next tab. 
 
     === "Formula"
 
         - Formula 
-            - MP Cost (Base MP, WL) = `⌊Base MP x (0.094 - (0.04*WL))⌋`
+            - MP Cost = `⌊(Base MP x (100 - R)) / 100⌋`
         - Terms
             - Base MP = The cost of the spell at any level. 
-            - WL = The level of Way of the Priest on a unit.    
+            - R = The MP Reduction % from the table (10% to 35%). Other MP cost-down effects add to R.
         - Floor Function (⌊ ⌋)  
             - The formula uses a floor function. The calculated value is rounded -down- to the nearest whole number independent of its decimal value. 
             - For example, if the calculated MP Cost = 3.84, then the MP cost would be rounded down to 3.  
             - MP cost can never go below 1. 
+        - Example 
+            - A 20 MP spell with Way of the Priest Lv7 = ⌊(20 x 65) / 100⌋ = 13 MP.
+        - Soft Cap 
+            - If the total R from all sources goes above 55%, only 30% of the amount above 55 counts.
+            - Way of the Priest alone (max 35%) never reaches the cap.
         - Data 
             - Base MP data from 63 spells from Lv1-7 against Lv1-7 Way of the Priest. Total of 441 data points. 
-            - The formula fit 437/441 observations. There is likely a small correction or a conditional override on a handful of spells. 
             - The Way of the Mage uses the exact same formula. 
             
 ### Mage
@@ -455,7 +525,7 @@
     
      </div>
 
-     - Note that Magic Detection is <Mage Specific> and does not apply if the unit has been class changed. 
+     - Note that Magic Detection is <Mage Specific> and does not apply if the unit has been class changed. It also works for Mage of the Black Rod and Tall Mage. 
 
 === "Thaumaturgy"
 
@@ -469,7 +539,10 @@
 
     - Damage reduction %s are the same across all Types (elements). 
     - Largest gains are at Level 5 and Level 7. 
-    - Only applies to Type skill and spells, not normal attacks. The only exceptions are the Black Dragon, Fire Dragon, and Black Dragon of the Depths whose normal attacks also do Type damage.   
+    - Only applies to attacks of the matching Type. Fire Thaumaturgy does nothing against a Water attack.
+    - A normal attack takes the Type of the attacker. Most enemies' normal attacks have no Type, so Thaumaturgy does not apply. Enemies with a Type on their normal attack (for example the Black Dragon, Fire Dragon, and Black Dragon of the Depths) do trigger it.
+    - Untyped Thaumaturgy only reduces attacks marked as Untyped. It does not reduce hits that have no Type at all.
+    - Several sources of the same Type (Thaumaturgy, gear) add together. Past a total of -100%, only half of the extra counts.   
 
 === " Way of the Mage" 
 
@@ -478,7 +551,7 @@
         <div class="nofilter-table nosort-table" markdown>
         
         | MP Reduction % &emsp; &emsp; &emsp;            | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 | Lv6 | Lv7 | 
-        |:--------------------------|-----|- ---|-----|-- --|-----|-----|-----|
+        |:--------------------------|-----|-----|-----|-----|-----|-----|-----|
         | Per Level                 | 10% | 4%  | 4%  | 4%  | 4%  | 4%  | 5%  |    
         | Total                     | 10% | 14% | 18% | 22% | 26% | 30% | 35% |    
     
@@ -486,22 +559,27 @@
     
         - 10% reduction at Level 1. 
         - All subsequent levels are an additional 4% for levels 2-6, and 5% at Level 7. 
+        - Only reduces the MP cost of attack, stat debuff, and status ailment spells.
         - To calculate the exact value of a spell at different levels of the passive see the next tab. 
     
     === "Formula"
     
         - Formula 
-            - MP Cost (Base MP, WL) = `⌊Base MP x (0.094 - (0.04*WL))⌋`
+            - MP Cost = `⌊(Base MP x (100 - R)) / 100⌋`
         - Terms
             - Base MP = The cost of the spell at any level. 
-            - WL = The level of Way of the Mage on a unit.    
+            - R = The MP Reduction % from the table (10% to 35%). Other MP cost-down effects add to R.
         - Floor Function (⌊ ⌋)  
             - The formula uses a floor function. The calculated value is rounded -down- to the nearest whole number independent of its decimal value. 
             - For example, if the calculated MP Cost = 3.84, then the MP cost would be rounded down to 3.  
             - MP cost can never go below 1. 
+        - Example 
+            - A 20 MP spell with Way of the Mage Lv7 = ⌊(20 x 65) / 100⌋ = 13 MP.
+        - Soft Cap 
+            - If the total R from all sources goes above 55%, only 30% of the amount above 55 counts.
+            - Way of the Mage alone (max 35%) never reaches the cap.
         - Data 
-            - Base MP data from 63 spells from Lv1-7 against Lv1-7 Way of the Priest. Total of 441 data points. 
-            - The formula fit 437/441 observations. There is likely a small correction or a conditional override on a handful of spells. 
+            - Base MP data from 63 spells from Lv1-7 against Lv1-7 Way of the Mage. Total of 441 data points. 
             - The Way of the Priest uses the exact same formula. 
 
 ### Ninja
@@ -525,19 +603,20 @@
     | Critical Chance % &emsp; &emsp; &emsp; &emsp; | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 | Lv6 | Lv7 | 
     |:----------------|----|----|----|----|----|-----|-----|
     | Weapon          | 2% | 3% | 4% | 5% | 6% | 7%  | 8%  |
-    | Bare-Handed     | 2% | 3% | 4% | 5% | 9% | 10% | 12% |
+    | Bare-Handed     | 4% | 6% | 8% | 10% | 15% | 17% | 20% |
 
     </div>
 
     - Only activates on normal attacks. It is rolled per hit, so multi-hit gacha weapons like the Citrus-Blossom Hairpin (Yuzu) and Raven Daggers (Aldric) increase your chances.    
-    - We do not know the actual % chance because the formula has two parts. 
-        - Base % (Values in the table)
-        - DEX Scaling % (Formula unknown)
-        - Actual % = Base % + DEX Scaling %
-    - Things become more complicated because each enemy has its own level of Critical Tolerance. For example, we do not know how much +20 Critical Tolerance reduces the Actual % value. Collecting this data is not practical or possible at this point since there are so many unknowns. 
+    - The Bare-Handed row is the full base value (the weapon value plus the bare-handed bonus).
+    - Formula, step 1: Base Chance = `Table % + ⌊(DEX x 8) / 100⌋`. Every 100 DEX adds +8%.
+    - Formula, step 2: Final % = `(Enemy Critical Tolerance % / 100) x (Base Chance + (Luck Gap x 0.05))`
+        - Luck Gap = your Luck - the enemy's Luck, limited to -100 to +100.
+        - +2% if your attack's element is strong against the enemy, -2% if it is weak.
+    - Example: Lv7 with a weapon, 100 DEX, same Luck as the enemy, enemy tolerance 100% = 8 + 8 = 16%.
     - Other
-        - Scales off Dexterity, not Luck. 
-        - Fixed cap of 50%. 
+        - Scales off Dexterity, and the Luck difference with the enemy also counts. 
+        - There is no fixed cap. 
         - "Bare-handed" means not having a weapon equipped in either hand. 
     
 === "Empty Husk" 
@@ -553,7 +632,8 @@
 
     Mechanics
     
-    - Only applies to physical attacks. If you fail the Evasion check, then Empty Husk will roll. It is completely independent.
+    - Empty Husk rolls first, before the normal Evasion check. If it fails, the normal Evasion check still happens. It is completely independent.
+    - Testing suggested it only works on physical attacks, but the game code does not limit it to physical attacks. Needs a re-test against spells.
     - Values are a fixed % and do not scale with any Trait. 
     - Based on testing, the "No Armor" requirement means having no defensive gear equipped (Head, Hand, Body, Shield, Foot, Accessory). 
     - Stacks with Concealment, which uses a similar mechanism.
@@ -574,9 +654,12 @@
     - Daggers and Kunai only.
     - Dual-wielding has no impact on your Main Hand (MH) damage. It does have 2 sets of penalties for the Off-Hand (OH) depending on the type of attack.  
     - For basic attacks the damage is reduced by 55% at Level 1. Example: A 100 damage attack would be reduced to 45 damage at Level 1. The penalty decreases per skill level. 
+        - The 55% is subtracted from your total damage bonus, not multiplied. Other damage-up effects are added first, then the 55% comes off.
     - For attack skills things become more complicated. A percent of the OH's Attack Power (20% at Level 1) is added to the MH Attack Power before it goes through the damage pipeline calculation. 
+        - Formula: ATK for skills = `MH ATK + ⌈OH ATK x (ATK Contribution % / 100)⌉` (rounded up).
     - In practice, higher OH Attack Power lets you hit a skill's soft caps faster. The % added increases with each skill level. 
-    - Evasion and Action Speed are both derived stats from the SPD trait. The -15% penalty applies to the SPD trait, which indirectly reduces the unit's Evasion and Action Speed stat. The wording of the in-game description is confusing. We are still testing to see if there is any other factor involved.  
+    - The -15% penalty is taken from the unit's base Evasion and base Action Speed directly, not from the SPD trait. It only applies while dual wielding.
+        - The penalty is rounded in your favor. Example: base Evasion 33 loses 4, not 5.  
 
 === "Vitality Jutsu" 
 
@@ -588,7 +671,10 @@
 
     </div>
 
-    - Values are for 100% HP. The effect is roughly halfed at low HP. 
+    - Values are for 100% HP. The bonus shrinks as HP drops and reaches 0 at 5% HP or below.
+    - Formula: Bonus % = `⌈Table % x ((HP% - 5) / 95)⌉` (rounded up).
+    - Example: Lv7 at 50% HP = ⌈20 x (45 / 95)⌉ = 10%.
+    - Adds to your other damage bonuses (it is not multiplied on top of them). 
     - Testing shows that the passive also applies to Spell damage. It is likely coded as a universal damage modifier versus ATK Power per its description. 
 
 === "Essence of the Ninjato" 
@@ -599,11 +685,47 @@
     |-----|------|
     | Attack Ratio (damage calc) |  1.0 | 
     | Evasion Ratio (damage calc) | 0.5 | 
-    | Surety from Evasion Ratio |  0.1 | 
+    | Surety from Evasion Ratio |  0.1 + 0.05 + 0.05 | 
     
     </div>
     
     - Skill is capped at level 1
+    - Ninjato only.
+    - Damage: Effective Attack = `⌈(ATK x 1.0) + (EVA x 0.5)⌉` (rounded up).
+    - Surety comes from three parts that add together:
+        - ⌊EVA x 0.10⌋, up to 15
+        - ⌊EVA x 0.05⌋, up to 25
+        - ⌊EVA x 0.05⌋, no cap
+    - Example: 200 EVA = 15 + 10 + 10 = +35 Surety.
+    - The Surety bonus is added before the attack and removed at the end of the turn, so it does not pile up.
+
+=== "Gale" 
+
+    <div class="nofilter-table nosort-table" markdown>
+
+    |                   | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 | Lv6 | Lv7 |
+    |:------------------|-----|-----|-----|-----|-----|-----|-----|
+    | Attack Power &emsp; &emsp; &emsp; &emsp; | 10  | 15  | 20  | 25  | 30  | 35  | 40  |
+    | Attack Power %    | 10% | 10% | 15% | 15% | 20% | 20% | 25% |
+
+    </div>
+
+    - When the user evades an attack, Attack Power goes up for 2 turns.
+    - Gives both a flat bonus and a % of base Attack Power.
+
+=== "Linked Steps, Relentless Assault" 
+
+    <div class="nofilter-table nosort-table" markdown>
+
+    |                   | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 | Lv6 | Lv7 |
+    |:------------------|-----|-----|-----|-----|-----|-----|-----|
+    | Damage Up % &emsp; &emsp; &emsp; &emsp; | 15% | 17% | 20% | 22% | 25% | 27% | 30% |
+
+    </div>
+
+    - If an action defeats an enemy, the next action deals more damage. An action that defeats nothing turns the bonus off again.
+    - Random-target skills check every hit: a hit that defeats its target turns the bonus on for the later hits, and a hit that doesn't turns it off.
+    - Adds to your other damage bonuses (it is not multiplied on top of them).
 
 
 ### Samurai 
@@ -614,16 +736,15 @@
 
     |                   | Lv1 | Lv2    | Lv3    | Lv4    | Lv5    | Lv6    | Lv7     |
     |:------------------|-----|--------|--------|--------|--------|--------|---------|
-    | Attack Power      |  4  | 1 (5)  | 1 (6)  | 1 (7)  | 1 (8)  | 1 (9)  | 1 (10)  |
-    | Magic Power       |  4  | 1 (5)  | 1 (6)  | 1 (7)  | 1 (8)  | 1 (9)  | 1 (10)  |
-    | Total             |  8  | 2 (10) | 2 (12) | 2 (14) | 2 (16) | 2 (18) | 2 (20)  |
-    | Effective ATK &emsp; &emsp; &emsp; &emsp;     |  5  | 7      | 8      | 9      | 10     | 12     | 13      |
+    | Attack Power % &emsp; &emsp; &emsp; &emsp; |  4% | 1% (5%)  | 1% (6%)  | 1% (7%)  | 1% (8%)  | 1% (9%)  | 1% (10%)  |
+    | Magic Power %     |  4% | 1% (5%)  | 1% (6%)  | 1% (7%)  | 1% (8%)  | 1% (9%)  | 1% (10%)  |
 
     </div>
 
-    - Must be under 50% HP to activate. HP% is evaluated at the start of each turn and can trigger multiple times in a fight. 
-    - The passive gives flat stat gains. It does not produce the damage values that would be consistent with a % modifier at higher skill levels. The listed values assume a +1 gain for both Attack and Magic Power. 
-    - The Effective Attack row is `Total (Attack Power + Magic Power) x 0.65` for Level 1 of Divine Path. 
+    - Must be at or below 50% HP to activate. HP% is evaluated at the start of each of your turns and lasts 1 turn, so it can trigger multiple times in a fight. 
+    - The bonus is a % of base Attack Power and base Magic Power, not a flat amount. At Level 1, 4% is small, so it can look flat in testing.
+    - Formula: Bonus = `⌈(Base Stat x %) / 100⌉` (rounded up).
+    - Example: 200 base ATK at Level 7 = +20 ATK.
 
 === "Concentration" 
 
@@ -631,15 +752,15 @@
 
     |                          | Lv1 | Lv2    | Lv3    | Lv4    | Lv5    | Lv6    | Lv7    |
     |:-------------------------|-----|--------|--------|--------|--------|--------|--------|
-    | ATK per turn &emsp; &emsp; &emsp; &emsp;      |  15 | 1 (16) | 1 (17) | 1 (18) | 1 (19) | 1 (20) | 1 (21) |
-    | MAG per turn      |  15 | 1 (16) | 1 (17) | 1 (18) | 1 (19) | 1 (20) | 1 (21) |
-    | Estimated cap            |  30 |     30 |     30 |     30 |     30 |     30 |     30 |
-
-    - Attack and Magic power increase each turn. The effect is negated if you change weapons. 
-    - Based on testing there seems to be a fixed cap of 30 per stat across all levels. At Level 1 it takes 2 turns to reach. 
-    - The Level 1 stat values are confirmed. Level 2-7 are estimates at +1 per level as Level 7 does not reach the stat cap on its own after one turn. 
+    | Max ATK / MAG Bonus % &emsp; &emsp; &emsp; |  15% | 16% | 17% | 18% | 19% | 20% | 21% |
+    | Turns to Reach Max       |  30 |     30 |     30 |     30 |     30 |     30 |     30 |
 
     </div>
+
+    - Attack Power and Magic Power go up a little every turn, as a % of the stat. The bonus reaches its max after 30 turns.
+    - Formula: Bonus % = `⌊((Turns Passed - 1) / 30) x Max %⌋` (rounded down), then the Max % from turn 31 on.
+    - Example: Level 1 gains about +1% every 2 turns, and reaches +15% after 30 turns.
+    - The effect resets if you change equipment. 
     
 === "Divine Path" 
 
@@ -655,6 +776,8 @@
     - Effective Damage = `Modifier x (ATK Power + MAG Power)` 
     - At Level 1, Effective Damage = `0.65 x (ATK Power + MAG Power)`
     - Higher levels increase the modifier % being used. Each level is a 1% increase. 
+    - The result is rounded up.
+    - Samurai and Samurai of the Black Rod only. Applies to physical attacks.
     
 === "Thousandfold Grip"
 
@@ -662,14 +785,13 @@
     
     |                   | Lv1 | Lv2     | Lv3     | Lv4     | Lv5     | Lv6     | Lv7     |
     |:------------------|-----|---------|---------|---------|---------|---------|---------|
-    | Surety % &emsp; &emsp; &emsp; &emsp; |  10% | 1% (11%) | 1% (12%) | 1% (13%) | 1% (14%) | 1% (15%) | 1% (17%) |
+    | Surety &emsp; &emsp; &emsp; &emsp; |  10 | 1 (11) | 1 (12) | 1 (13) | 1 (14) | 1 (15) | 2 (17) |
     
     </div>
 
-    - Unique passive that operates as a Surety % modifier. It does not give flat Surety. 
-    - Formula: `Base SUR + (1 + Surety %)`
-    - Tested through Level 5. Each level gives exactly 1%. It is possible Level 7 gives a larger bonus. 
-    - Note that this passive has several restrictions before it will activate.
+    - Gives flat Surety: `SUR + Table Value`.
+    - Each level gives +1, and Level 7 gives +2.
+    - Restrictions: an Odachi must be equipped, and it only activates when using an Odachi skill.
 
 === "Mysta Energy Manipulation"
 
@@ -681,7 +803,24 @@
 
     </div>
 
-    - Flat increase to MAG Power. 
+    - Flat increase to MAG Power.
+    - Requires a Katana or Odachi. Samurai and Samurai of the Black Rod only.
+
+=== "Anticipation"
+
+    <div class="nofilter-table nosort-table" markdown>
+
+    |                   | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 | Lv6 | Lv7 |
+    |:------------------|-----|-----|-----|-----|-----|-----|-----|
+    | Evasion &emsp; &emsp; &emsp; &emsp;   | 15  | 17  | 20  | 22  | 25  | 27  | 30  |
+    | Evasion %         | 8%  | 9%  | 10% | 11% | 12% | 13% | 15% |
+
+    </div>
+
+    - When the same enemy attacks you again with a physical attack, your Evasion goes up against that enemy.
+    - Gives both a flat bonus and a % of base Evasion: `Flat + ((Base EVA x %) / 100)`.
+    - Removed when you take a hit.
+    - Requires a Katana. Samurai and Samurai of the Black Rod only. 
 
 ### Ranger
 
@@ -699,6 +838,20 @@
 
 === "Second Arrow" 
 
+    <div class="nofilter-table nosort-table" markdown>
+
+    |                   | Lv1 | Lv2    | Lv3    | Lv4    | Lv5    | Lv6    | Lv7     |
+    |:------------------|-----|--------|--------|--------|--------|--------|---------|
+    | Proc Chance &emsp; &emsp; &emsp; &emsp; | 4%  | 1% (5%) | 1% (6%) | 1% (7%) | 1% (8%) | 1% (9%) | 1% (10%) |
+
+    </div>
+
+    - When attacking with a normal attack or attack skill and there is more than one enemy, there is a chance to hit a different enemy instead.
+    - Table values are the base proc chance and do not include the Luck bonus.
+    - Formula: Proc Chance % = `Base + (Luck x 0.08)`. The decimal is kept.
+    - Luck here is the unit's own Luck, including passive Luck bonuses. Luck buffs gained during battle do not count.
+    - Example: Lv7 with 50 Luck = 10 + 4 = 14%.
+
 === "Sniper" 
 
     <div class="nofilter-table nosort-table" markdown>
@@ -711,9 +864,107 @@
     </div> 
 
     - Ranger uses a completely different damage formula that other classes. 
-    - Formula: Effective Attack = `(Attack Power x 0.50) + (Accuracy x 1.50)`
+    - Formula: Effective Attack = `⌈(Attack Power x 0.50) + (Accuracy x Modifier)⌉` (rounded up). Modifier = 1.50 at Level 1.
     - The Attack power modifier is held constant at 0.50 for all levels. Only the Accuracy modifier increases. 
-    - Based on testing it is roughly 2% per level. Level 7 might see a 2-5% jump. 
+    - The Accuracy modifier goes up by exactly 2% per level, including Level 7 (1.62x).
+    - Example: Lv1 with 200 ATK and 100 ACC = ⌈100 + 150⌉ = 250 Effective Attack. 
+
+### Monk
+
+=== "Stats" 
+
+    <div class="nofilter-table nosort-table" markdown>
+    
+    | Passive Name &emsp; &emsp; &emsp;     | Inherit  &emsp; &emsp; &emsp; &emsp;  | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 | Lv6 | Lv7 | 
+    |:----------------|:---------|----|----|----|----|----|----|----|
+    | Accuracy Up     |          | 2  | 2 (4)  | 4 (8)  | 4 (12)  | 4 (16)  | 4 (20)  | 5 (25)  |
+    | Evasion Up      |          | 2  | 2 (4)  | 4 (8)  | 4 (12)  | 4 (16)  | 4 (20)  | 5 (25)  |
+    
+     </div>
+
+=== "Way of Ki Refinement" 
+
+    - Learned at Monk Lv1. One level only. Monk-specific.
+    - Lets normal attacks build Kindled Spirit, and adds to the Kindled Spirit built by skills.
+    - Kindled Spirit caps at 300 and starts each battle at 0.
+
+    <div class="nofilter-table nosort-table" markdown>
+
+    |                                   | Lv1 |
+    |:----------------------------------|-----|
+    | Kindled Spirit per Attack (flat) &emsp; &emsp; | 5   |
+    | Kindled Spirit from Skills        | +10% |
+
+    </div>
+
+=== "The Willow Snaps Back" 
+
+    - Learned at Monk Lv3. Monk-specific.
+    - **Parry:** when hit by a single-target physical attack, it has a chance to cut the damage taken. If the attack is close/mid-range, the Monk also counterattacks.
+    - **Counter:** when the Monk evades a single-target close/mid-range attack, it has a chance to counterattack.
+    - Counterattacks build Kindled Spirit.
+    - The counterattack hits 1 enemy for 100% ATK + 10 per hit, using the weapon's hit count.
+
+    <div class="nofilter-table nosort-table" markdown>
+
+    |                          | Lv1  | Lv2  | Lv3  | Lv4  | Lv5  | Lv6  | Lv7  |
+    |:-------------------------|------|------|------|------|------|------|------|
+    | Parry: Damage Taken &emsp; &emsp; | -20% | -25% | -30% | -35% | -40% | -45% | -50% |
+    | Counter: Base Chance     | 20%  | 22%  | 25%  | 27%  | 30%  | 32%  | 35%  |
+
+    </div>
+
+    - Counter chance also rises with Luck (Luck factor 8 at every level).
+    - The parry chance depends on the Monk's Dexterity and Luck against the enemy's Accuracy. The game's settings for it: base 15%, minimum 10%, maximum 95%.
+
+=== "Way of the Pressure Point" 
+
+    - Learned at Monk Lv9. One level only. Monk-specific.
+    - Gives normal attacks a chance to build Break, and raises the Break built by skills.
+    - Building Break on the same enemy several times in a row gives less each time: 100% → 50% → 25%. This resets when that enemy takes an action.
+    - Broken enemies have lower Evasion.
+
+=== "No Thought, No Delusion" 
+
+    - Learned at Monk Lv40.
+    - At the start of the Monk's turn, it has a chance to cure one listed status.
+
+    <div class="nofilter-table nosort-table" markdown>
+
+    |                   | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 | Lv6 | Lv7 |
+    |:------------------|-----|-----|-----|-----|-----|-----|-----|
+    | Cure Chance &emsp; &emsp; &emsp; | 15% | 18% | 23% | 26% | 31% | 35% | 40% |
+    | Cures             | Confusion, Charm | Confusion, Charm | + Fear | + Fear | + Fear | + Fear | + Fear |
+
+    </div>
+
+    - Cures at most 1 status per turn.
+
+=== "Secret Art of Energy Release" 
+
+    - Learned at Monk Lv53. Monk-specific.
+    - Raises the damage of Energy Release Techniques (skills tagged "Rush", such as Thousandfold Ferocity).
+
+    <div class="nofilter-table nosort-table" markdown>
+
+    |                   | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 | Lv6 | Lv7 |
+    |:------------------|-----|-----|-----|-----|-----|-----|-----|
+    | Damage Up &emsp; &emsp; &emsp;  | 30% | 32% | 33% | 35% | 37% | 38% | 40% |
+
+    </div>
+
+=== "Lingering Break" 
+
+    - Learned at Monk Lv68. Monk-specific.
+    - When an enemy becomes Broken, part of its Break stays on it afterwards.
+
+    <div class="nofilter-table nosort-table" markdown>
+
+    |                   | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 | Lv6 | Lv7 |
+    |:------------------|-----|-----|-----|-----|-----|-----|-----|
+    | Break Kept &emsp; &emsp; &emsp; | 20% | 22% | 25% | 28% | 30% | 32% | 35% |
+
+    </div>
 
 ## Legendary 
 
@@ -724,7 +975,7 @@
     - Fixed damage reduction (DR) % that procs off the Luck stat.
 - The DR % is fixed at all levels. It is 50% for Adam and 30% as an inherit. This DR applies to any source of damage.
 - Stacks with Way of the Knight, Sanctuary's Blessing, and the Knight Cloak accessory.
-- We do not currently know the exact proc rate formula. But, what we -do- know is that it roughly doubles at Level 4. This is one of the single most powerful things you can do to improve a unit's survivability. 
+- The proc chance scales with Luck, and the Luck part doubles at Level 4. See the Proc Chance Formula tab. This is one of the single most powerful things you can do to improve a unit's survivability. 
 
 === "Self"
 
@@ -732,6 +983,8 @@
 
     |                   | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 | Lv6 | Lv7 |
     |:------------------|-----|-----|-----|-----|-----|-----|-----|
+    | Base Proc Chance % | 25% | 28% | 32% | 35% | 40% | 45% | 50% |
+    | Scaling Factor    | 40% | 40% | 40% | 80% | 80% | 80% | 80% |
     | Damage Reduction &emsp; &emsp; &emsp;  | 50% | 50% | 50% | 50% | 50% | 50% | 50% |
     | MP Up             | -   | -   | -   | -   | -   | -   | 20  |
 
@@ -743,19 +996,25 @@
 
     |                   | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 | Lv6 | 
     |:------------------|-----|-----|-----|-----|-----|-----|
+    | Base Proc Chance % | 0%  | 20% | 25% | 30% | 35% | 40% | 
+    | Scaling Factor    | 40% | 40% | 40% | 80% | 80% | 80% | 
     | Damage Reduction &emsp; &emsp; &emsp; | 30% | 30% | 30% | 30% | 30% | 30% | 
 
     </div>
 
 === "Proc Chance Formula" 
 
-    - The community-derived formulas for Level 1 are: 
-        - Adam: `10 + 0.30 x Luck`
-        - Inherited: `5 + 0.30 x Luck`
-    - Deriving a more accurate formula that scales with higher levels is being worked on. 
-    - We suspect that higher levels increase the flat (base) portion of the formula with 1-2% increases to the 30% Luck modifier. Many passives follow this split structure. 
+    - Proc Chance % = `Base % + ((Luck x Scaling Factor) / 100)`. The decimal is kept.
+    - Base % and Scaling Factor are in the Self and Inherited tabs. The Scaling Factor doubles from 40% to 80% at Level 4.
+    - At Level 1 this is:
+        - Adam: `25 + (0.40 x Luck)`
+        - Inherited: `0 + (0.40 x Luck)`
+    - Luck here is the unit's own Luck, including passive Luck bonuses. Luck buffs gained during battle do not count.
+    - Example: Adam Lv4 with 50 Luck = 35% + ((50 x 80) / 100) = 35% + 40% = 75%. 
 
-### Aldric - Wisdom of the Crafty Dwarf 
+### Aldric - Wisdom of the Crafty Old Dwarf 
+
+- Disarm Trap gives both a flat bonus and a % of base Disarm Trap.
 
 === "Self"
 
@@ -765,6 +1024,7 @@
     |:------------------|-----|---------|---------|---------|---------|---------|---------|
     | Detect            | 2   | 2 (4)   | 4 (8)   | 4 (12)  | 4 (16)  | 4 (20)  | 5 (25)  |
     | Disarm Trap       | 4   | 2 (6)   | 4 (10)  | 2 (12)  | 2 (14)  | 6 (20)  | 4 (24)  |
+    | Disarm Trap %     | 2%  | 3%      | 4%      | 5%      | 6%      | 7%      | 8%      |
     | Evade Trap        | 2   | 2 (4)   | 4 (8)   | 4 (12)  | 4 (16)  | 4 (20)  | 5 (25)  |
     | Trapophobia Resist &emsp; &emsp; &emsp;  | 15  | 5 (20)  | 5 (25)  | 5 (30)  | 5 (35)  | 5 (40)  | 5 (45)  |
 
@@ -778,12 +1038,16 @@
     |:------------------|-----|---------|---------|---------|---------|---------|
     | Detect            | 1   | 1 (2)   | 2 (4)   | 2 (6)   | 2 (8)   | 2 (10)  | 
     | Disarm Trap       | 2   | 2 (4)   | 2 (6)   | 2 (8)   | 2 (10)  | 2 (12)  | 
+    | Disarm Trap %     | 1%  | 1%      | 2%      | 2%      | 3%      | 4%      | 
     | Evade Trap        | 1   | 1 (2)   | 2 (4)   | 2 (6)   | 2 (8)   | 2 (10)  | 
     | Trapophobia Resist &emsp; &emsp; &emsp;   | 10  | 3 (13)  | 2 (15)  | 3 (18)  | 2 (20)  | 5 (25)  | 
 
     </div>  
 
-### Alice - Blessings of Agora
+### Alice - Blessing of Agora
+
+- Adds extra turns to the stat buffs and debuffs the user applies.
+- Does not extend passive effects, trap skills, or effects marked as not extendable.
 
 === "Self" 
 
@@ -811,6 +1075,9 @@
 
 ### Alt Alice - Grace of the Dark One
 
+- When the user performs a skill or casts a spell, there is a chance to refund the full SP/MP cost paid, up to 40.
+- Works on both SP and MP skills. The chance is the table value and does not scale with any stat.
+
 === "Self" 
 
     <div class="nofilter-table nosort-table" markdown>
@@ -831,7 +1098,7 @@
     
     </div>
 
-### Debra - Blessings of the Beastfolk Goddess 
+### Debra - Blessing of the Beastfolk Goddess 
 
 === "Self"
 
@@ -855,7 +1122,9 @@
 
     </div>
 
-### Lanaville - Queen of Love and War 
+### Lanaville - Queen of War and Love 
+
+- Restores a flat amount of HP (the table value) to every ally after each battle you win. It always triggers.
 
 === "Self" 
 
@@ -913,6 +1182,7 @@
     | Dwarf-Kni     | HP                  | 4 | 2 | 2 | 2  | 4  | 2  | 2  | 2  | 2  | 6  | 2  | 2  | 4  | 4  |
     | Elf-Mag       | Magic Power         | 2 | 1 | 1 | 1  | 2  | 1  | 1  | 1  | 1  | 3  | 1  | 1  | 2  | 2  |
     | Elf-Pri       | Divine Power        | 2 | 1 | 1 | 1  | 2  | 1  | 1  | 1  | 1  | 3  | 1  | 1  | 2  | 2  |
+    | Elf-Ran       | SP                  | 1 | 1 | 1 | 1  | 1  | 1  | 1  | 1  | 1  | 1  | 1  | 1  | 1  | 1  |
     | Human-Fig     | Attack Power        | 2 | 1 | 1 | 1  | 2  | 1  | 1  | 1  | 1  | 3  | 1  | 1  | 2  | 2  |
     | Human-Nin     | Action Speed        | 1 | 1 | 1 | 1  | 1  | 1  | 1  | 1  | 1  | 1  | 1  | 1  | 1  | 1  |
     | Human-Pri     | MP                  | 2 | 1 | 1 | 1  | 2  | 1  | 1  | 1  | 1  | 3  | 1  | 1  | 2  | 2  |
@@ -926,10 +1196,11 @@
     
     | Name &emsp; &emsp; &emsp; &emsp;         | Stat     | Lv1| Lv2| Lv3| Lv4 | Lv5 | Lv6 | Lv7 | L8 | L9 | Lv10| Lv11| Lv12| Lv13| Lv14|
     | :------------ | :------- | --| --| --| ---| ---| ---| ---| ---| ---| ---| ---| ---| ---| -- |
-    | Beast-Thi     | Accuracy           | 2 | 3 | 4 | 5  | 7  | 9  | 9  | 10 | 11 | 14 | 15 | 16 | 18 | 20 |
+    | Beast-Thi     | Accuracy           | 2 | 3 | 4 | 5  | 7  | 8  | 9  | 10 | 11 | 14 | 15 | 16 | 18 | 20 |
     | Dwarf-Kni     | HP                 | 4 | 6 | 8 | 10 | 14 | 16 | 18 | 20 | 22 | 28 | 30 | 32 | 36 | 40 |
     | Elf-Mag       | Magic Power        | 2 | 3 | 4 | 5  | 7  | 8  | 9  | 10 | 11 | 14 | 15 | 16 | 18 | 20 |
     | Elf-Pri       | Divine Power       | 2 | 3 | 4 | 5  | 7  | 8  | 9  | 10 | 11 | 14 | 15 | 16 | 18 | 20 |
+    | Elf-Ran       | SP                 | 1 | 2 | 3 | 4  | 5  | 6  | 7  | 8  | 9  | 10 | 11 | 12 | 13 | 14 |
     | Human-Fig     | Attack Power      | 2 | 3 | 4 | 5  | 7  | 8  | 9  | 10 | 11 | 14 | 15 | 16 | 18 | 20 |
     | Human-Nin     | Action Speed       | 1 | 2 | 3 | 4  | 5  | 6  | 7  | 8  | 9  | 10 | 11 | 12 | 13 | 14 |
     | Human-Pri     | MP                 | 2 | 3 | 4 | 5  | 7  | 8  | 9  | 10 | 11 | 14 | 15 | 16 | 18 | 20 |
