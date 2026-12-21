@@ -1,4 +1,4 @@
-{% set chardata = pd_read_csv('../data/adventurers.csv', 
+{% set chardata = pd_read_csv('../data/adventurers.csv', dtype='str',
    index_col='Name').fillna("").loc[title] %}
  
 # {{title}}  ![](../img/{{title.replace(" ","-") | lower }}-{{chardata['Primary Class'].replace(" ","-") | lower}}.jpg){align=right width="350" height=auto}  
