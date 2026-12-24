@@ -438,13 +438,13 @@
     === "Map D5"
         ![](./img/patti-apostate-of-the-sea-loc.png)
 
-??? danger "The Lurking Flutter Hunting-Fey - Valeon Plains - 80 Medals"
+??? danger "The Lurking Flutter Hunting-Fey - Valeon Grasslands - 80 Medals"
 
     === "Wanted Poster" 
         ![](./img/the-lurking-flutter-hunting-fey.png)
 
     === "Bounty Details"
-        - Roaming, but will turn white and attempt to run away. Other enemies will turn red and attempt to chase you.
+        - Roams around the first big rock on the right just after the entrance. See map tab for coordinates and visual. Will turn white and attempt to run away. Other enemies will turn red and attempt to chase you.
         - 1,600 Gold Reward
         - 1 Bounty Mark
         - 80 Bounty Medals
@@ -455,8 +455,9 @@
         - Spawns with 2 Dragonflies (900 HP) and 2 Vorpal Bunnies (300 HP) in the front row. The Pixie is in the back row.
 
     === "Map Location"
-        - Looking south from entrance:
+        - Looking north from main entrance:
         ![](./img/the-lurking-flutter-hunting-fey-loc.png)
+		Map always empty but rock coordinates are x:171 y:44
 
 ??? danger "The Unending Breath of Stone - D1 - 70 Medals" 
 
