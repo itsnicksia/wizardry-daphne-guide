@@ -1165,6 +1165,7 @@
         - Priest: 5 DIV, 5 RES
         - Mage: 10 MP, 5 MAG
         - Healer:  5 DIV, 5 MAG, 5 ASPD
+		- Monk: 5 ATK, 5 ACC, 5 Eva  
     - Unique Classes:  
         - Wanderer: 5 ATK, 5 ACC  
         - Mage of the Black Rod: 10 MP, 5 MAG  
