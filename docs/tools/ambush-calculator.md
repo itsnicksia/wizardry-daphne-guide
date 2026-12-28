@@ -107,7 +107,7 @@
 
         - For each party position enter the character's Eye of Kalshum skill level. (default 0, only Yeka can reach level 7)
         - Indicate if one of the positions is Yekaterina. (Error if more than one checked.)
-        - The result at the bottom is the overall liklihood that an ambush will be prevented.  
+        - The result at the bottom is the overall likelihood that an ambush will be prevented.  
 
         <table>
             <tr><td colspan="3" style="text-align: center;"><b>Party Eye of Kalshum details:</b></td></tr>
