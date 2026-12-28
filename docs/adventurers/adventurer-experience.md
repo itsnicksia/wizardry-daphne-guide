@@ -1,6 +1,6 @@
 # Adventurer Experience
 
-## Experience Chart
+## Experience Chart  
 
 <div class="nosort-table nofilter-table" markdown>
 
