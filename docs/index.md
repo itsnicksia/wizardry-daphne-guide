@@ -1,4 +1,4 @@
-# Wizardry Variants: Daphne Community Guide
+# Wizardry Variants: Daphne Community Guide  
 
 !!! warning "**Warning: This guide contains spoilers.**"
 
